@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hookwerk — Meta Ads für KMU</title>
-  <meta name="description" content="Hookwerk plant, gestaltet und optimiert Meta Ads auf Facebook und Instagram für Schweizer KMU. Kampagnen und Ad-Creatives aus einer Hand, mit verständlichem Reporting.">
+  <title>Hookwerk — Mehr Kundenanfragen für KMU</title>
+  <meta name="description" content="Hookwerk bringt Schweizer KMU mit Werbung auf Instagram und Facebook zu mehr Anfragen und Buchungen. Wir übernehmen alles: Videos, Texte, Einrichtung und Auswertung.">
   <link rel="canonical" href="https://hookwerk.ch/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Hookwerk">
-  <meta property="og:title" content="Hookwerk — Meta Ads für KMU">
-  <meta property="og:description" content="Meta Ads und Ad-Creatives aus einer Hand, für Schweizer KMU, die mit Facebook und Instagram neue Kunden gewinnen wollen.">
+  <meta property="og:title" content="Hookwerk — Mehr Kundenanfragen für KMU">
+  <meta property="og:description" content="Werbung auf Instagram und Facebook, die Ihnen neue Kunden bringt. Wir übernehmen alles, Sie kümmern sich um Ihre Kunden.">
   <meta property="og:url" content="https://hookwerk.ch/">
   <meta property="og:locale" content="de_CH">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Hookwerk — Meta Ads für KMU">
-  <meta name="twitter:description" content="Meta Ads und Ad-Creatives aus einer Hand, für Schweizer KMU.">
+  <meta name="twitter:title" content="Hookwerk — Mehr Kundenanfragen für KMU">
+  <meta name="twitter:description" content="Werbung auf Instagram und Facebook, die Ihnen neue Kunden bringt.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,12 +25,12 @@
     "@type": "ProfessionalService",
     "name": "Hookwerk",
     "url": "https://hookwerk.ch/",
-    "description": "Meta Ads und Ad-Creatives für Schweizer KMU",
+    "description": "Werbung auf Instagram und Facebook für Schweizer KMU",
     "areaServed": "CH",
     "address": { "@type": "PostalAddress", "addressCountry": "CH" },
     "makesOffer": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Meta Ads Kampagnen-Management" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ad-Creatives für Facebook und Instagram" } }
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Social-Media-Werbung für KMU" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Werbevideos und Werbebilder" } }
     ]
   }
   </script>
@@ -47,11 +47,12 @@
       --accent-line: rgba(198,244,50,0.28);
       --on-accent: #0c0d10;
       --text: #f2f3f5;
+      --text2: #c4c8d0;
       --muted: #969ca8;
-      --radius: 14px;
+      --radius: 16px;
     }
 
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
 
     body {
       background: var(--bg);
@@ -120,7 +121,7 @@
 
     .nav-cta { padding: 0.55rem 1.3rem; font-size: 0.95rem !important; }
 
-    .btn-primary { padding: 0.95rem 2rem; display: inline-block; }
+    .btn-primary { padding: 1rem 2.1rem; display: inline-block; }
 
     .btn-primary:hover, .nav-cta:hover {
       transform: translateY(-1px);
@@ -129,7 +130,7 @@
 
     .btn-outline {
       color: var(--text);
-      padding: 0.95rem 2rem;
+      padding: 1rem 2.1rem;
       border-radius: 999px;
       text-decoration: none;
       font-weight: 600;
@@ -148,7 +149,7 @@
       align-items: center;
       padding: 8rem 5% 5rem;
       background:
-        radial-gradient(circle at 80% 30%, rgba(198,244,50,0.08) 0%, transparent 45%),
+        radial-gradient(circle at 80% 35%, rgba(198,244,50,0.08) 0%, transparent 45%),
         var(--bg);
     }
 
@@ -179,9 +180,9 @@
     h1 em { font-style: normal; color: var(--accent); }
 
     .hero-sub {
-      color: #c4c8d0;
-      font-size: 1.15rem;
-      max-width: 48ch;
+      color: var(--text2);
+      font-size: 1.18rem;
+      max-width: 46ch;
       margin-bottom: 2.25rem;
     }
 
@@ -189,10 +190,10 @@
       display: flex;
       gap: 1rem;
       flex-wrap: wrap;
-      margin-bottom: 2.5rem;
+      margin-bottom: 2rem;
     }
 
-    .hero-points {
+    .ticks {
       display: flex;
       flex-wrap: wrap;
       gap: 0.6rem 1.75rem;
@@ -201,7 +202,7 @@
       font-size: 0.92rem;
     }
 
-    .hero-points li::before {
+    .ticks li::before {
       content: '✓';
       color: var(--accent);
       font-weight: 700;
@@ -212,7 +213,7 @@
     .ad-mock-wrap { position: relative; justify-self: center; }
 
     .ad-mock {
-      width: min(340px, 100%);
+      width: min(330px, 100%);
       background: #fff;
       color: #1c1e21;
       border-radius: 20px;
@@ -305,22 +306,45 @@
       font-size: 0.82rem;
     }
 
-    .chip {
+    .notif {
       position: absolute;
-      background: var(--surface2);
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      background: rgba(25,28,34,0.96);
       border: 1px solid var(--border);
-      color: var(--text);
+      border-radius: 14px;
+      padding: 0.7rem 0.95rem;
+      box-shadow: 0 18px 45px rgba(0,0,0,0.5);
       font-size: 0.8rem;
-      font-weight: 500;
-      padding: 0.55rem 0.9rem;
-      border-radius: 12px;
-      box-shadow: 0 16px 40px rgba(0,0,0,0.45);
+      line-height: 1.3;
       white-space: nowrap;
+      opacity: 0;
+      animation: pop 0.6s ease forwards;
     }
 
-    .chip b { color: var(--accent); font-weight: 600; }
-    .chip-1 { top: 42%; left: -24%; }
-    .chip-2 { bottom: 16%; right: -18%; }
+    .notif b { display: block; color: var(--text); font-size: 0.84rem; }
+    .notif span { color: var(--muted); }
+
+    .notif-icon {
+      width: 30px; height: 30px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: var(--on-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .notif-1 { top: 8%; right: -16%; animation-delay: 0.8s; }
+    .notif-2 { bottom: 20%; left: -22%; animation-delay: 1.6s; }
+
+    @keyframes pop {
+      from { opacity: 0; transform: translateY(10px) scale(0.96); }
+      to { opacity: 1; transform: none; }
+    }
 
     /* SECTION COMMONS */
     section { padding: 7rem 5%; }
@@ -335,9 +359,9 @@
 
     .section-intro {
       color: var(--muted);
-      max-width: 56ch;
+      max-width: 58ch;
       margin-bottom: 3.5rem;
-      font-size: 1.05rem;
+      font-size: 1.08rem;
     }
 
     .label {
@@ -349,6 +373,9 @@
       margin-bottom: 1rem;
       display: block;
     }
+
+    .center { text-align: center; }
+    .center .section-intro { margin-left: auto; margin-right: auto; }
 
     /* PROBLEM */
     #problem { background: var(--surface); }
@@ -366,75 +393,165 @@
       background: var(--bg);
     }
 
-    .problem-card h3 {
-      font-size: 1.15rem;
+    .problem-card .q {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.2rem;
       font-weight: 600;
-      margin-bottom: 0.5rem;
+      line-height: 1.3;
+      margin-bottom: 0.6rem;
     }
 
     .problem-card p { color: var(--muted); font-size: 0.95rem; }
 
-    .problem-x {
-      display: inline-flex;
-      width: 32px; height: 32px;
-      border-radius: 8px;
-      align-items: center;
-      justify-content: center;
-      background: rgba(255,92,92,0.12);
-      color: #ff7a7a;
-      font-weight: 700;
-      margin-bottom: 1rem;
+    .problem-answer {
+      margin-top: 2.5rem;
+      font-size: 1.15rem;
+      color: var(--text2);
+      max-width: 60ch;
     }
 
-    /* SERVICES */
-    .services-grid {
+    .problem-answer strong { color: var(--accent); font-weight: 600; }
+
+    /* HOW IT WORKS */
+    .how-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      grid-template-columns: repeat(3, 1fr);
       gap: 1.5rem;
+      position: relative;
     }
 
-    .service-card {
+    .how-step {
       background: var(--surface2);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 2.25rem;
+      position: relative;
+    }
+
+    .how-icon {
+      width: 56px; height: 56px;
+      border-radius: 14px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-line);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .how-icon svg { width: 28px; height: 28px; }
+
+    .how-step h3 { font-size: 1.3rem; font-weight: 600; margin-bottom: 0.6rem; }
+    .how-step p { color: var(--muted); font-size: 0.97rem; }
+
+    .how-num {
+      position: absolute;
+      top: 1.75rem; right: 1.75rem;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* SPLIT: WE / YOU */
+    #split { background: var(--surface); }
+
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .split-card {
+      border-radius: var(--radius);
+      padding: 2.5rem;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+
+    .split-card.we {
+      border-color: var(--accent-line);
+      background: linear-gradient(160deg, rgba(198,244,50,0.07), transparent 60%), var(--bg);
+    }
+
+    .split-card h3 {
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .split-tag {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--on-accent);
+    }
+
+    .split-tag.muted { background: var(--surface2); color: var(--muted); border: 1px solid var(--border); }
+
+    .split-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem 1.5rem;
+    }
+
+    .split-card.you .split-list { grid-template-columns: 1fr; }
+
+    .split-list li {
+      display: flex;
+      gap: 0.6rem;
+      color: var(--text2);
+      font-size: 0.97rem;
+    }
+
+    .split-list li::before {
+      content: '✓';
+      color: var(--accent);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .split-card.you .split-list li::before { content: '→'; color: var(--muted); }
+
+    .split-note { margin-top: 1.75rem; color: var(--muted); font-size: 0.9rem; }
+
+    /* INDUSTRIES */
+    .industry-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 1rem;
+    }
+
+    .industry {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
       transition: border-color 0.2s, transform 0.2s;
     }
 
-    .service-card:hover { border-color: var(--accent-line); transform: translateY(-4px); }
+    .industry:hover { border-color: var(--accent-line); transform: translateY(-3px); }
 
-    .service-num {
-      font-family: 'Space Grotesk', sans-serif;
-      font-weight: 700;
-      color: var(--accent);
+    .industry-emoji { font-size: 1.8rem; margin-bottom: 0.75rem; display: block; }
+    .industry h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: 0.3rem; }
+    .industry p { color: var(--muted); font-size: 0.85rem; }
+
+    .industry-more {
+      margin-top: 1.75rem;
+      color: var(--muted);
       font-size: 0.95rem;
-      margin-bottom: 1.25rem;
-      display: block;
     }
 
-    .service-card h3 {
-      font-size: 1.3rem;
-      font-weight: 600;
-      margin-bottom: 0.6rem;
-    }
-
-    .service-card p { color: var(--muted); font-size: 0.95rem; }
-
-    .service-list {
-      list-style: none;
-      margin-top: 1.25rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.4rem;
-      font-size: 0.88rem;
-      color: #c4c8d0;
-    }
-
-    .service-list li::before {
-      content: '→';
-      color: var(--accent);
-      margin-right: 0.5rem;
-    }
+    .industry-more a { color: var(--accent); }
 
     /* CASES */
     #cases { background: var(--surface); }
@@ -499,27 +616,27 @@
       margin-bottom: 0.75rem;
     }
 
-    .case-card > p { color: var(--muted); font-size: 0.92rem; margin-bottom: 1.5rem; }
+    .case-card > p { color: var(--muted); font-size: 0.93rem; margin-bottom: 1.5rem; }
 
-    .case-stats {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 0.75rem;
+    .case-result {
       margin-top: auto;
       padding-top: 1.25rem;
       border-top: 1px solid var(--border);
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+      flex-wrap: wrap;
     }
 
-    .case-stat strong {
-      display: block;
+    .case-result strong {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.35rem;
+      font-size: 2.2rem;
       font-weight: 700;
-      color: var(--text);
-      line-height: 1.2;
+      color: var(--accent);
+      line-height: 1;
     }
 
-    .case-stat span { font-size: 0.75rem; color: var(--muted); }
+    .case-result span { color: var(--text2); font-size: 0.92rem; }
 
     /* PROCESS */
     .process-grid {
@@ -545,8 +662,10 @@
       display: block;
     }
 
-    .process-step h3 { font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem; }
-    .process-step p { color: var(--muted); font-size: 0.9rem; }
+    .process-step h3 { font-size: 1.15rem; font-weight: 600; margin-bottom: 0.5rem; }
+    .process-step p { color: var(--muted); font-size: 0.93rem; }
+
+    .process-cta { margin-top: 3.5rem; }
 
     /* PRINCIPLES */
     #principles { background: var(--surface); }
@@ -566,12 +685,18 @@
       padding: 2rem;
     }
 
-    .principle h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: 0.45rem; }
-    .principle p { color: var(--muted); font-size: 0.9rem; }
+    .principle h3 { font-size: 1.08rem; font-weight: 600; margin-bottom: 0.45rem; }
+    .principle p { color: var(--muted); font-size: 0.92rem; }
 
     /* FAQ */
+    .faq-wrap {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
     .faq-list {
-      max-width: 780px;
       display: flex;
       flex-direction: column;
       gap: 0.75rem;
@@ -589,7 +714,7 @@
       cursor: pointer;
       font-family: 'Space Grotesk', sans-serif;
       font-weight: 600;
-      font-size: 1.02rem;
+      font-size: 1.04rem;
       list-style: none;
       display: flex;
       align-items: center;
@@ -612,7 +737,7 @@
     .faq-item p {
       padding: 0 1.5rem 1.25rem;
       color: var(--muted);
-      font-size: 0.93rem;
+      font-size: 0.95rem;
       line-height: 1.65;
     }
 
@@ -629,7 +754,7 @@
     .cta-band p {
       max-width: 50ch;
       margin: 0 auto 2rem;
-      font-size: 1.05rem;
+      font-size: 1.08rem;
       opacity: 0.85;
     }
 
@@ -648,15 +773,15 @@
       align-items: start;
     }
 
-    .contact-info p { color: var(--muted); margin-bottom: 1.5rem; }
+    .contact-info p { color: var(--muted); margin-bottom: 1.5rem; font-size: 1.05rem; }
 
     .check-list {
       list-style: none;
       display: flex;
       flex-direction: column;
       gap: 0.7rem;
-      font-size: 0.95rem;
-      color: #c4c8d0;
+      font-size: 0.97rem;
+      color: var(--text2);
     }
 
     .check-list li::before {
@@ -670,6 +795,10 @@
       display: flex;
       flex-direction: column;
       gap: 1rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
     }
 
     .form-row {
@@ -681,11 +810,11 @@
     input, textarea, select {
       background: var(--surface2);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
+      border-radius: 12px;
       padding: 0.85rem 1rem;
       color: var(--text);
       font-family: 'Inter', sans-serif;
-      font-size: 0.92rem;
+      font-size: 0.95rem;
       width: 100%;
       transition: border-color 0.2s;
       outline: none;
@@ -695,7 +824,7 @@
 
     input:focus, textarea:focus, select:focus { border-color: var(--accent); }
 
-    textarea { resize: vertical; min-height: 130px; }
+    textarea { resize: vertical; min-height: 120px; }
 
     select option { background: var(--surface2); }
 
@@ -703,19 +832,18 @@
       background: var(--accent);
       color: var(--on-accent);
       border: none;
-      padding: 0.95rem 2rem;
+      padding: 1rem 2rem;
       border-radius: 999px;
       font-family: 'Inter', sans-serif;
-      font-size: 0.98rem;
+      font-size: 1rem;
       font-weight: 600;
       cursor: pointer;
       transition: transform 0.2s, box-shadow 0.2s;
-      align-self: flex-start;
     }
 
     .form-submit:hover { transform: translateY(-1px); box-shadow: 0 10px 30px rgba(198,244,50,0.25); }
 
-    .form-hint { font-size: 0.8rem; color: var(--muted); }
+    .form-hint { font-size: 0.8rem; color: var(--muted); text-align: center; }
     .form-hint a { color: var(--muted); }
 
     /* FOOTER */
@@ -732,11 +860,27 @@
 
     footer a { color: inherit; }
 
+    /* MOBILE STICKY CTA */
+    .mobile-cta {
+      display: none;
+      position: fixed;
+      left: 1rem; right: 1rem; bottom: 1rem;
+      z-index: 90;
+      text-align: center;
+      box-shadow: 0 12px 35px rgba(0,0,0,0.5);
+      transition: opacity 0.25s, transform 0.25s;
+    }
+
+    .mobile-cta.hidden { opacity: 0; transform: translateY(20px); pointer-events: none; }
+
     /* RESPONSIVE */
     @media (max-width: 960px) {
       #hero { grid-template-columns: 1fr; gap: 3.5rem; padding-top: 7.5rem; }
-      .chip-1 { left: -6%; }
-      .chip-2 { right: -6%; }
+      .notif-1 { right: -6%; }
+      .notif-2 { left: -6%; }
+      .how-grid { grid-template-columns: 1fr; }
+      .split-grid { grid-template-columns: 1fr; }
+      .faq-wrap { grid-template-columns: 1fr; gap: 1rem; }
     }
 
     @media (max-width: 768px) {
@@ -744,11 +888,14 @@
       .nav-links li:not(:last-child) { display: none; }
       section { padding: 4.5rem 6%; }
       #hero { padding: 7rem 6% 4rem; }
-      .chip { display: none; }
-      .case-stat strong { font-size: 1.1rem; white-space: nowrap; }
+      .notif-1 { right: -2%; top: 4%; }
+      .notif-2 { left: -2%; }
+      .split-list { grid-template-columns: 1fr; }
       .contact-wrapper { grid-template-columns: 1fr; gap: 3rem; }
       .form-row { grid-template-columns: 1fr; }
-      footer { flex-direction: column; gap: 0.5rem; text-align: center; }
+      form { padding: 1.5rem; }
+      footer { flex-direction: column; gap: 0.5rem; text-align: center; padding-bottom: 6rem; }
+      .mobile-cta { display: block; }
     }
   </style>
 </head>
@@ -761,32 +908,32 @@
       hookwerk
     </a>
     <ul class="nav-links">
-      <li><a href="#services">Leistungen</a></li>
-      <li><a href="#cases">Fallbeispiele</a></li>
-      <li><a href="#process">Ablauf</a></li>
-      <li><a href="#faq">FAQ</a></li>
-      <li><a href="#contact" class="nav-cta">Gratis Ads-Check</a></li>
+      <li><a href="#how">So funktioniert's</a></li>
+      <li><a href="#industries">Branchen</a></li>
+      <li><a href="#cases">Beispiele</a></li>
+      <li><a href="#faq">Fragen</a></li>
+      <li><a href="#contact" class="nav-cta">Erstgespräch</a></li>
     </ul>
   </nav>
 
   <!-- HERO -->
   <section id="hero">
     <div>
-      <span class="eyebrow">Meta Ads für Schweizer KMU</span>
-      <h1>Ads, die <em>Kunden</em> bringen. Nicht nur Likes.</h1>
+      <span class="eyebrow">Für Schweizer KMU</span>
+      <h1>Mehr Kunden&shy;anfragen. <em>Ohne</em> dass Sie sich darum kümmern müssen.</h1>
       <p class="hero-sub">
-        Wir planen, gestalten und optimieren Ihre Werbung auf Facebook und Instagram.
-        Kampagnen und Creatives aus einer Hand, damit Ihr Werbebudget zu Anfragen,
-        Buchungen und Verkäufen wird.
+        Wir machen Werbung auf Instagram und Facebook, die Menschen in Ihrer Region
+        auf Ihr Geschäft aufmerksam macht. Vom Video bis zur Auswertung übernehmen wir alles.
+        Sie kümmern sich um Ihre neuen Kunden.
       </p>
       <div class="hero-actions">
-        <a href="#contact" class="btn-primary">Kostenlosen Ads-Check anfragen</a>
-        <a href="#cases" class="btn-outline">Fallbeispiele ansehen</a>
+        <a href="#contact" class="btn-primary">Kostenloses Erstgespräch</a>
+        <a href="#how" class="btn-outline">So funktioniert's</a>
       </div>
-      <ul class="hero-points">
-        <li>Kampagnen &amp; Creatives aus einer Hand</li>
-        <li>Verständliches Reporting</li>
-        <li>Werbekonto bleibt Ihres</li>
+      <ul class="ticks">
+        <li>Kostenlos &amp; unverbindlich</li>
+        <li>Keine Vorkenntnisse nötig</li>
+        <li>Antwort innert 24 Stunden</li>
       </ul>
     </div>
 
@@ -810,97 +957,129 @@
           <div class="ad-cta-btn">Jetzt buchen</div>
         </div>
       </div>
-      <div class="chip chip-1"><b>Hook</b> in den ersten 3 Sekunden</div>
-      <div class="chip chip-2">Zielgruppe: <b>20 km</b> Umkreis</div>
+      <div class="notif notif-1">
+        <div class="notif-icon">✓</div>
+        <div><b>Neue Buchung</b><span>Donnerstag, 14:30 Uhr</span></div>
+      </div>
+      <div class="notif notif-2">
+        <div class="notif-icon">✉</div>
+        <div><b>Neue Anfrage</b><span>«Haben Sie nächste Woche Zeit?»</span></div>
+      </div>
     </div>
   </section>
 
   <!-- PROBLEM -->
   <section id="problem">
-    <span class="label">Kennen Sie das?</span>
-    <h2>Werbung geschaltet.<br>Kaum Anfragen.</h2>
+    <span class="label">Kommt Ihnen das bekannt vor?</span>
+    <h2>Gutes Angebot.<br>Zu wenig Anfragen.</h2>
     <p class="section-intro">
-      Viele KMU probieren Meta Ads aus und hören wieder auf, weil das Geld weg ist und nichts
-      zurückkommt. Meistens liegt es nicht an der Plattform, sondern an diesen drei Punkten.
+      Die meisten KMU, mit denen wir sprechen, sind richtig gut in dem, was sie tun.
+      Nur wissen das zu wenig Leute.
     </p>
     <div class="problem-grid">
       <div class="problem-card">
-        <div class="problem-x">✕</div>
-        <h3>Der «Beitrag bewerben»-Knopf</h3>
-        <p>Boosten bringt Reichweite und Likes, aber selten Kunden. Ohne Kampagnenziel, Tracking und Tests optimiert Meta auf das Falsche.</p>
+        <div class="q">«Wir leben von Empfehlungen.»</div>
+        <p>Das ist ein gutes Zeichen. Aber Empfehlungen kann man nicht planen, und in ruhigen Wochen fehlen sie genau dann, wenn man sie braucht.</p>
       </div>
       <div class="problem-card">
-        <div class="problem-x">✕</div>
-        <h3>Creatives, die untergehen</h3>
-        <p>Im Feed entscheidet sich in drei Sekunden, ob jemand stehen bleibt. Ein Standardbild mit Logo wird einfach weggescrollt.</p>
+        <div class="q">«Posten bringt nichts.»</div>
+        <p>Regelmässig Beiträge zu machen kostet viel Zeit. Gesehen werden sie trotzdem fast nur von Leuten, die Sie schon kennen.</p>
       </div>
       <div class="problem-card">
-        <div class="problem-x">✕</div>
-        <h3>Keine Zeit, kein Überblick</h3>
-        <p>Werbeanzeigenmanager, Pixel, Zielgruppen, Auswertungen: Neben dem Tagesgeschäft bleibt dafür kaum Zeit.</p>
+        <div class="q">«Werbung haben wir mal probiert.»</div>
+        <p>Ein Beitrag hervorgehoben, ein paar Likes bekommen, aber keine Kunden. Das liegt selten an der Idee, sondern an der Umsetzung.</p>
+      </div>
+    </div>
+    <p class="problem-answer">
+      Die Lösung: <strong>Werbung, die gezielt neue Kunden in Ihrer Region erreicht</strong>, gemacht von Leuten, die das jeden Tag tun.
+    </p>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how">
+    <span class="label">So funktioniert's</span>
+    <h2>Einfach erklärt,<br>in drei Schritten.</h2>
+    <p class="section-intro">
+      Fast alle Ihre Kunden sind täglich auf Instagram oder Facebook. Genau dort zeigen wir ihnen Ihr Angebot.
+    </p>
+    <div class="how-grid">
+      <div class="how-step">
+        <span class="how-num">01</span>
+        <div class="how-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#c6f432" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg>
+        </div>
+        <h3>Wir gestalten Ihre Werbung</h3>
+        <p>Kurze Videos und Bilder, die im Handy auffallen und in wenigen Sekunden zeigen, warum man zu Ihnen kommen sollte.</p>
+      </div>
+      <div class="how-step">
+        <span class="how-num">02</span>
+        <div class="how-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#c6f432" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        </div>
+        <h3>Die richtigen Leute sehen sie</h3>
+        <p>Ihre Werbung erscheint bei Menschen in Ihrer Region, die zu Ihren Kunden passen, während sie durch Instagram und Facebook scrollen.</p>
+      </div>
+      <div class="how-step">
+        <span class="how-num">03</span>
+        <div class="how-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#c6f432" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H7l-3 3z"/><path d="M8 9h8M8 12h5"/></svg>
+        </div>
+        <h3>Interessierte melden sich</h3>
+        <p>Per Anruf, Nachricht, Formular oder Online-Buchung. Sie bekommen die Anfragen direkt und kümmern sich um den Rest.</p>
       </div>
     </div>
   </section>
 
-  <!-- SERVICES -->
-  <section id="services">
-    <span class="label">Leistungen</span>
-    <h2>Alles, was gute<br>Meta Ads brauchen.</h2>
-    <p class="section-intro">
-      Von der Einrichtung bis zum monatlichen Report übernehmen wir die ganze Arbeit.
-      Sie konzentrieren sich auf Ihre Kunden.
-    </p>
-    <div class="services-grid">
-      <div class="service-card">
-        <span class="service-num">01</span>
-        <h3>Kampagnen-Setup</h3>
-        <p>Ein sauberes Fundament, damit Meta weiss, wen es erreichen soll und was ein Erfolg ist.</p>
-        <ul class="service-list">
-          <li>Business Manager &amp; Werbekonto</li>
-          <li>Pixel &amp; Conversion-Tracking</li>
-          <li>Zielgruppen &amp; Kampagnenstruktur</li>
+  <!-- SPLIT -->
+  <section id="split">
+    <span class="label">Ihr Aufwand</span>
+    <h2>Wir machen die Arbeit.<br>Sie bekommen die Kunden.</h2>
+    <p class="section-intro">Sie brauchen kein Fachwissen und keine Zeit für Social Media. So ist die Arbeit aufgeteilt:</p>
+    <div class="split-grid">
+      <div class="split-card we">
+        <h3>Das übernehmen wir <span class="split-tag">Hookwerk</span></h3>
+        <ul class="split-list">
+          <li>Planung: wen wir erreichen und womit</li>
+          <li>Videos, Bilder und Werbetexte</li>
+          <li>Die gesamte technische Einrichtung</li>
+          <li>Werbung schalten und laufend verbessern</li>
+          <li>Budget so einsetzen, dass es sich lohnt</li>
+          <li>Monatlicher Bericht in verständlicher Sprache</li>
         </ul>
       </div>
-      <div class="service-card">
-        <span class="service-num">02</span>
-        <h3>Ad-Creatives</h3>
-        <p>Videos und Bilder, die im Feed auffallen. Produziert von uns, gemacht für Facebook und Instagram.</p>
-        <ul class="service-list">
-          <li>Reels &amp; Kurzvideos</li>
-          <li>Bild- &amp; Karussell-Ads</li>
-          <li>Hooks, Texte &amp; Varianten</li>
+      <div class="split-card you">
+        <h3>Das machen Sie <span class="split-tag muted">Sie</span></h3>
+        <ul class="split-list">
+          <li>Ein Gespräch über Ihr Geschäft und Ihre Ziele</li>
+          <li>Ab und zu ein Foto oder Video vom Handy (wenn Sie möchten)</li>
+          <li>Neue Anfragen beantworten</li>
         </ul>
-      </div>
-      <div class="service-card">
-        <span class="service-num">03</span>
-        <h3>Optimierung &amp; Tests</h3>
-        <p>Wir testen laufend, was funktioniert, und verschieben das Budget dorthin, wo es am meisten bringt.</p>
-        <ul class="service-list">
-          <li>A/B-Tests von Creatives &amp; Texten</li>
-          <li>Budget-Steuerung</li>
-          <li>Retargeting</li>
-        </ul>
-      </div>
-      <div class="service-card">
-        <span class="service-num">04</span>
-        <h3>Reporting</h3>
-        <p>Jeden Monat ein klarer Bericht: was investiert wurde, was zurückkam und was wir als Nächstes tun.</p>
-        <ul class="service-list">
-          <li>Monatlicher Report</li>
-          <li>Kosten pro Anfrage / Buchung</li>
-          <li>Konkrete nächste Schritte</li>
-        </ul>
+        <p class="split-note">Keine Fotoshootings nötig, keine Software zu lernen.</p>
       </div>
     </div>
+  </section>
+
+  <!-- INDUSTRIES -->
+  <section id="industries">
+    <span class="label">Branchen</span>
+    <h2>Für Betriebe, die vor Ort<br>Kunden gewinnen wollen.</h2>
+    <p class="section-intro">Besonders gut funktioniert unsere Werbung für lokale Dienstleister und Geschäfte.</p>
+    <div class="industry-grid">
+      <div class="industry"><span class="industry-emoji">💇</span><h3>Coiffeur &amp; Beauty</h3><p>Mehr Online-Buchungen, auch unter der Woche</p></div>
+      <div class="industry"><span class="industry-emoji">🏋️</span><h3>Fitness &amp; Sport</h3><p>Probetrainings und neue Mitglieder</p></div>
+      <div class="industry"><span class="industry-emoji">🔨</span><h3>Handwerk</h3><p>Offertanfragen aus der Region</p></div>
+      <div class="industry"><span class="industry-emoji">🍽️</span><h3>Gastronomie</h3><p>Reservationen und Events füllen</p></div>
+      <div class="industry"><span class="industry-emoji">🩺</span><h3>Praxen &amp; Therapie</h3><p>Neue Patientinnen und Patienten</p></div>
+      <div class="industry"><span class="industry-emoji">🛍️</span><h3>Läden &amp; Onlineshops</h3><p>Mehr Besucher und Verkäufe</p></div>
+    </div>
+    <p class="industry-more">Ihre Branche ist nicht dabei? <a href="#contact">Fragen Sie uns einfach</a>, wir sagen Ihnen ehrlich, ob es passt.</p>
   </section>
 
   <!-- CASES -->
   <section id="cases">
-    <span class="label">Fallbeispiele</span>
+    <span class="label">Beispiele</span>
     <h2>So kann das aussehen.</h2>
-    <p class="section-intro">
-      Drei typische Ausgangslagen von KMU und wie wir sie mit Meta Ads angehen würden.
-    </p>
+    <p class="section-intro">Drei typische Situationen von KMU und was Werbung auf Instagram und Facebook dort bewirken kann.</p>
     <p class="cases-note">Hinweis: Fiktive Beispiele zur Veranschaulichung, keine echten Kundendaten.</p>
     <div class="cases-grid">
       <article class="case-card">
@@ -908,39 +1087,27 @@
           <span class="case-branch">Coiffeur-Salon</span>
           <span class="case-badge">Beispiel</span>
         </div>
-        <h3>Mehr Online-Buchungen unter der Woche</h3>
-        <p>Vorher-Nachher-Reels mit klarem Hook, ausgespielt an Personen im Umkreis von 15 km. Retargeting für alle, die das Video zur Hälfte angesehen haben.</p>
-        <div class="case-stats">
-          <div class="case-stat"><strong>64</strong><span>Buchungen</span></div>
-          <div class="case-stat"><strong>CHF 9.40</strong><span>pro Buchung</span></div>
-          <div class="case-stat"><strong>6 Wo.</strong><span>Laufzeit</span></div>
-        </div>
+        <h3>Unter der Woche waren zu viele Termine frei.</h3>
+        <p>Kurze Vorher-Nachher-Videos, gezeigt an Menschen im Umkreis von 15 km. Wer sich interessiert, bucht direkt online.</p>
+        <div class="case-result"><strong>64</strong><span>neue Buchungen in 6 Wochen</span></div>
       </article>
       <article class="case-card">
         <div class="case-top">
           <span class="case-branch">Fitnessstudio</span>
           <span class="case-badge">Beispiel</span>
         </div>
-        <h3>Probetrainings im Januar füllen</h3>
-        <p>Lead-Formular direkt in Instagram, drei Creative-Varianten im Test. Nach zwei Wochen ging das Budget komplett auf das stärkste Video.</p>
-        <div class="case-stats">
-          <div class="case-stat"><strong>112</strong><span>Anmeldungen</span></div>
-          <div class="case-stat"><strong>CHF 7.10</strong><span>pro Anmeldung</span></div>
-          <div class="case-stat"><strong>6 Wo.</strong><span>Laufzeit</span></div>
-        </div>
+        <h3>Im Januar sollten neue Mitglieder kommen.</h3>
+        <p>Ein Angebot für ein kostenloses Probetraining. Anmelden geht mit zwei Klicks direkt in Instagram.</p>
+        <div class="case-result"><strong>112</strong><span>Anmeldungen zum Probetraining</span></div>
       </article>
       <article class="case-card">
         <div class="case-top">
           <span class="case-branch">Handwerksbetrieb</span>
           <span class="case-badge">Beispiel</span>
         </div>
-        <h3>Qualifizierte Offertanfragen statt Streuverlust</h3>
-        <p>Projektvideos aus echten Baustellen, kombiniert mit einem kurzen Anfrageformular mit Vorqualifizierung nach Budget und Region.</p>
-        <div class="case-stats">
-          <div class="case-stat"><strong>23</strong><span>Anfragen</span></div>
-          <div class="case-stat"><strong>CHF 52</strong><span>pro Anfrage</span></div>
-          <div class="case-stat"><strong>8 Wo.</strong><span>Laufzeit</span></div>
-        </div>
+        <h3>Zu viele Anfragen passten nicht zum Betrieb.</h3>
+        <p>Videos von echten Projekten und ein kurzes Formular, das gleich nach Region und Budget fragt.</p>
+        <div class="case-result"><strong>23</strong><span>passende Offertanfragen in 8 Wochen</span></div>
       </article>
     </div>
   </section>
@@ -948,95 +1115,104 @@
   <!-- PROCESS -->
   <section id="process">
     <span class="label">Ablauf</span>
-    <h2>In vier Schritten<br>zur ersten Kampagne.</h2>
-    <p class="section-intro">Klar strukturiert, ohne Fachchinesisch. Sie wissen jederzeit, woran wir arbeiten.</p>
+    <h2>So starten wir<br>zusammen.</h2>
+    <p class="section-intro">Klar und ohne Fachchinesisch. Sie wissen jederzeit, woran wir arbeiten.</p>
     <div class="process-grid">
       <div class="process-step">
         <span class="process-number">01</span>
-        <h3>Gratis Ads-Check</h3>
-        <p>Wir schauen uns Ihr Angebot, Ihre Zielgruppe und bisherige Werbung an und sagen Ihnen ehrlich, ob Meta Ads für Sie Sinn machen.</p>
+        <h3>Kostenloses Erstgespräch</h3>
+        <p>Rund 20 Minuten am Telefon oder per Video. Wir lernen Ihr Geschäft kennen und sagen Ihnen ehrlich, ob Werbung bei Ihnen Sinn macht.</p>
       </div>
       <div class="process-step">
         <span class="process-number">02</span>
-        <h3>Strategie &amp; Angebot</h3>
-        <p>Sie erhalten einen konkreten Plan mit Ziel, Budget-Empfehlung und einem transparenten Angebot.</p>
+        <h3>Klares Angebot</h3>
+        <p>Sie erhalten einen Plan mit Ziel, empfohlenem Werbebudget und unserem Preis. Ohne Kleingedrucktes.</p>
       </div>
       <div class="process-step">
         <span class="process-number">03</span>
-        <h3>Creatives &amp; Launch</h3>
-        <p>Wir produzieren die Creatives, richten Tracking und Kampagnen ein und gehen live.</p>
+        <h3>Start der Werbung</h3>
+        <p>Wir produzieren Videos und Bilder, richten alles ein und schalten die Werbung. Sie geben vorher Ihr OK.</p>
       </div>
       <div class="process-step">
         <span class="process-number">04</span>
-        <h3>Testen &amp; Skalieren</h3>
-        <p>Wir optimieren laufend, berichten monatlich und erhöhen das Budget erst, wenn die Zahlen stimmen.</p>
+        <h3>Verbessern &amp; wachsen</h3>
+        <p>Wir schauen laufend, was am besten funktioniert, und berichten Ihnen jeden Monat verständlich, was es gebracht hat.</p>
       </div>
     </div>
+    <div class="process-cta"><a href="#contact" class="btn-primary">Erstgespräch vereinbaren</a></div>
   </section>
 
   <!-- PRINCIPLES -->
   <section id="principles">
-    <span class="label">Unsere Grundsätze</span>
+    <span class="label">Unser Versprechen</span>
     <h2>Fair und transparent.</h2>
     <p class="section-intro">So arbeiten wir mit jedem Kunden.</p>
     <div class="principles-grid">
       <div class="principle">
-        <h3>Ihr Werbekonto bleibt Ihres</h3>
-        <p>Konto, Daten und Zielgruppen gehören Ihnen. Wir arbeiten mit Zugriffsrechten, nicht mit Besitz.</p>
+        <h3>Verständlich statt kompliziert</h3>
+        <p>Keine Fachbegriffe, keine Zahlenfriedhöfe. Sie erfahren, was die Werbung gebracht hat, in einfachen Worten.</p>
       </div>
       <div class="principle">
-        <h3>Budget geht direkt an Meta</h3>
-        <p>Das Werbebudget bezahlen Sie direkt an Meta. Unser Honorar ist davon klar getrennt.</p>
+        <h3>Ihr Werbegeld bleibt sichtbar</h3>
+        <p>Das Werbebudget bezahlen Sie direkt an die Plattform. Unser Honorar ist davon klar getrennt.</p>
       </div>
       <div class="principle">
-        <h3>Zahlen statt Ausreden</h3>
-        <p>Wir messen, was zählt: Anfragen, Buchungen, Verkäufe. Nicht Likes und Reichweite.</p>
+        <h3>Alles gehört Ihnen</h3>
+        <p>Ihr Werbekonto, Ihre Videos, Ihre Daten. Auch wenn wir einmal nicht mehr zusammenarbeiten.</p>
       </div>
       <div class="principle">
         <h3>Ehrliche Einschätzung</h3>
-        <p>Wenn Meta Ads für Ihr Geschäft nicht passen, sagen wir es Ihnen im Ads-Check.</p>
+        <p>Wenn Werbung für Ihr Geschäft nicht passt, sagen wir es Ihnen, bevor Sie Geld ausgeben.</p>
       </div>
     </div>
   </section>
 
   <!-- FAQ -->
   <section id="faq">
-    <span class="label">FAQ</span>
-    <h2>Häufige Fragen.</h2>
-    <p class="section-intro">Was KMU vor dem Start meistens wissen möchten.</p>
-    <div class="faq-list">
-      <details class="faq-item">
-        <summary>Was kostet die Zusammenarbeit?</summary>
-        <p>Die Kosten bestehen aus zwei Teilen: unserem Honorar für Setup, Creatives und Betreuung sowie Ihrem Werbebudget, das direkt an Meta geht. Nach dem Ads-Check erhalten Sie ein transparentes Angebot ohne versteckte Kosten.</p>
-      </details>
-      <details class="faq-item">
-        <summary>Wie viel Werbebudget brauche ich?</summary>
-        <p>Das hängt von Ihrer Branche, Ihrer Region und Ihrem Ziel ab. Im Ads-Check geben wir Ihnen eine konkrete Empfehlung, mit der aussagekräftige Tests möglich sind, ohne Geld zu verbrennen.</p>
-      </details>
-      <details class="faq-item">
-        <summary>Wann sehe ich erste Ergebnisse?</summary>
-        <p>Erste Daten gibt es meist nach wenigen Tagen. Bis eine Kampagne stabil und optimiert läuft, rechnen Sie mit einigen Wochen, denn Meta braucht Zeit zum Lernen und wir brauchen Daten für gute Entscheidungen.</p>
-      </details>
-      <details class="faq-item">
-        <summary>Muss ich Bilder oder Videos liefern?</summary>
-        <p>Nein. Die Creatives produzieren wir selbst. Bestehendes Material wie Fotos, Logos oder Videos ist hilfreich und wird gerne eingebaut, ist aber keine Voraussetzung.</p>
-      </details>
-      <details class="faq-item">
-        <summary>Was brauche ich, damit es losgehen kann?</summary>
-        <p>Eine Facebook-Seite und idealerweise ein Instagram-Profil. Werbekonto, Business Manager und Tracking richten wir bei Bedarf gemeinsam mit Ihnen ein.</p>
-      </details>
-      <details class="faq-item">
-        <summary>Für welche Unternehmen eignet sich das?</summary>
-        <p>Besonders gut für lokale Dienstleister, Gastronomie, Fitness, Beauty, Handwerk und kleine Onlineshops, also überall dort, wo Kunden in Ihrer Region oder online gezielt erreicht werden können.</p>
-      </details>
+    <div class="faq-wrap">
+      <div>
+        <span class="label">Fragen</span>
+        <h2>Häufige Fragen.</h2>
+        <p class="section-intro">Was Unternehmerinnen und Unternehmer uns vor dem Start am häufigsten fragen. Ihre Frage ist nicht dabei? <a href="#contact" style="color: var(--accent);">Schreiben Sie uns.</a></p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Ich kenne mich mit Social Media kaum aus. Ist das ein Problem?</summary>
+          <p>Überhaupt nicht, die meisten unserer Gespräche beginnen genau so. Sie müssen weder posten noch eine Software bedienen. Wir erklären Ihnen alles, was Sie wissen müssen, in einfachen Worten.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Brauche ich ein Instagram- oder Facebook-Profil?</summary>
+          <p>Eine Facebook-Seite braucht es, damit Werbung geschaltet werden kann. Falls Sie noch keine haben, richten wir sie gemeinsam mit Ihnen ein. Ein aktives Profil mit vielen Beiträgen ist nicht nötig.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Was kostet das?</summary>
+          <p>Es gibt zwei Teile: unser Honorar für Videos, Einrichtung und Betreuung, und das Werbebudget, das Sie direkt an Instagram und Facebook (Meta) bezahlen. Nach dem Erstgespräch erhalten Sie ein klares Angebot ohne versteckte Kosten.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Wie viel Werbebudget brauche ich?</summary>
+          <p>Das hängt von Ihrer Branche und Region ab. Im Erstgespräch geben wir Ihnen eine konkrete Empfehlung: genug, um aussagekräftige Ergebnisse zu sehen, ohne Geld zu verschwenden.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Wann kommen die ersten Anfragen?</summary>
+          <p>Oft schon in den ersten Wochen. Bis die Werbung richtig rund läuft, dauert es meist etwas länger, weil wir testen, welche Videos und Botschaften bei Ihren Kunden am besten ankommen.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Können Sie Ergebnisse garantieren?</summary>
+          <p>Nein, und seien Sie vorsichtig bei allen, die das tun. Wie gut Werbung wirkt, hängt auch von Ihrem Angebot, Ihren Preisen und Ihrer Region ab. Was wir versprechen: ehrliche Einschätzung vorab, saubere Arbeit und volle Transparenz darüber, was Ihr Geld bewirkt.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Brauche ich eine eigene Website?</summary>
+          <p>Nicht zwingend. Anfragen können auch direkt über Instagram und Facebook, per Telefon oder über Ihr bestehendes Buchungstool kommen. Wir finden mit Ihnen den einfachsten Weg.</p>
+        </details>
+      </div>
     </div>
   </section>
 
   <!-- CTA BAND -->
   <section class="cta-band">
-    <h2>Lohnen sich Meta Ads für Sie?</h2>
-    <p>Finden Sie es im kostenlosen Ads-Check heraus. Unverbindlich, mit ehrlicher Einschätzung und konkreten Empfehlungen.</p>
-    <a href="#contact" class="btn-primary">Ads-Check anfragen →</a>
+    <h2>Finden wir heraus, was für Sie möglich ist.</h2>
+    <p>Im kostenlosen Erstgespräch schauen wir uns Ihr Geschäft an und sagen Ihnen ehrlich, ob und wie Werbung bei Ihnen funktioniert.</p>
+    <a href="#contact" class="btn-primary">Erstgespräch vereinbaren →</a>
   </section>
 
   <!-- CONTACT -->
@@ -1044,35 +1220,37 @@
     <div class="contact-wrapper">
       <div class="contact-info">
         <span class="label">Kontakt</span>
-        <h2>Kostenloser<br>Ads-Check.</h2>
-        <p>Erzählen Sie uns kurz von Ihrem Unternehmen. Wir melden uns innerhalb von 24 Stunden.</p>
+        <h2>Kostenloses<br>Erstgespräch.</h2>
+        <p>Erzählen Sie uns kurz von Ihrem Geschäft. Wir melden uns innerhalb von 24 Stunden und vereinbaren einen Termin.</p>
         <ul class="check-list">
-          <li>Analyse Ihrer Ausgangslage</li>
-          <li>Ehrliche Einschätzung des Potenzials</li>
-          <li>Empfehlung für Ziel &amp; Budget</li>
-          <li>Unverbindlich und kostenlos</li>
+          <li>Rund 20 Minuten, per Telefon oder Video</li>
+          <li>Ehrliche Einschätzung Ihrer Möglichkeiten</li>
+          <li>Konkrete Ideen für Ihr Geschäft</li>
+          <li>Kostenlos und unverbindlich</li>
         </ul>
       </div>
       <form action="https://formspree.io/f/mgojapye" method="POST" onsubmit="handleSubmit(event)">
         <input type="hidden" name="_subject" value="Neue Anfrage über Hookwerk">
         <div class="form-row">
           <input type="text" name="name" placeholder="Ihr Name" required>
-          <input type="email" name="email" placeholder="E-Mail-Adresse" required>
+          <input type="text" name="firma" placeholder="Unternehmen" required>
         </div>
         <div class="form-row">
-          <input type="text" name="firma" placeholder="Unternehmen" required>
-          <input type="text" name="website" placeholder="Website oder Instagram (optional)">
+          <input type="email" name="email" placeholder="E-Mail-Adresse" required>
+          <input type="tel" name="telefon" placeholder="Telefon (optional)">
         </div>
-        <select name="budget">
-          <option value="" disabled selected>Geplantes Werbebudget pro Monat</option>
-          <option>Unter CHF 500</option>
-          <option>CHF 500 – 1'500</option>
-          <option>CHF 1'500 – 5'000</option>
-          <option>Über CHF 5'000</option>
-          <option>Noch unklar</option>
+        <select name="branche">
+          <option value="" disabled selected>Ihre Branche</option>
+          <option>Coiffeur &amp; Beauty</option>
+          <option>Fitness &amp; Sport</option>
+          <option>Handwerk</option>
+          <option>Gastronomie</option>
+          <option>Praxis &amp; Therapie</option>
+          <option>Laden / Onlineshop</option>
+          <option>Andere</option>
         </select>
-        <textarea name="nachricht" placeholder="Was möchten Sie mit Meta Ads erreichen?"></textarea>
-        <button type="submit" class="form-submit">Ads-Check anfragen →</button>
+        <textarea name="nachricht" placeholder="Was wünschen Sie sich? Zum Beispiel: mehr Buchungen unter der Woche, neue Kunden aus der Region …"></textarea>
+        <button type="submit" class="form-submit">Erstgespräch anfragen →</button>
         <p class="form-hint">Mit dem Absenden akzeptieren Sie unsere <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
       </form>
     </div>
@@ -1087,6 +1265,8 @@
     <span>© 2026 Hookwerk · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
   </footer>
 
+  <a href="#contact" class="btn-primary mobile-cta">Kostenloses Erstgespräch</a>
+
   <script>
     async function handleSubmit(e) {
       e.preventDefault();
@@ -1100,12 +1280,22 @@
           headers: { 'Accept': 'application/json' }
         });
         if (!res.ok) throw new Error('send failed');
-        btn.textContent = 'Gesendet! Wir melden uns bald.';
+        btn.textContent = 'Gesendet! Wir melden uns innert 24 Stunden.';
       } catch (err) {
         btn.textContent = 'Fehler — bitte erneut versuchen.';
         btn.disabled = false;
       }
     }
+
+    // Hide the mobile CTA while the hero buttons or the contact form are on screen
+    const mobileCta = document.querySelector('.mobile-cta');
+    const visible = new Set();
+    const ctaObserver = new IntersectionObserver((entries) => {
+      entries.forEach(en => en.isIntersecting ? visible.add(en.target) : visible.delete(en.target));
+      mobileCta.classList.toggle('hidden', visible.size > 0);
+    });
+    ctaObserver.observe(document.querySelector('.hero-actions'));
+    ctaObserver.observe(document.querySelector('#contact'));
 
     // Subtle scroll fade-in
     const observer = new IntersectionObserver((entries) => {
@@ -1118,7 +1308,7 @@
       });
     }, { threshold: 0.1 });
 
-    document.querySelectorAll('.problem-card, .service-card, .case-card, .process-step, .principle, .faq-item').forEach(el => {
+    document.querySelectorAll('.problem-card, .how-step, .split-card, .industry, .case-card, .process-step, .principle, .faq-item').forEach(el => {
       el.style.opacity = '0';
       el.style.transform = 'translateY(20px)';
       el.style.transition = 'opacity 0.5s ease, transform 0.5s ease, border-color 0.2s';
