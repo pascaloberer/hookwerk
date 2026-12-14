@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hookwerk — Meta Ads für KMU</title>
+  <meta name="description" content="Hookwerk plant, gestaltet und optimiert Meta Ads auf Facebook und Instagram für Schweizer KMU. Kampagnen und Ad-Creatives aus einer Hand, mit verständlichem Reporting.">
+  <link rel="canonical" href="https://hookwerk.ch/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hookwerk">
+  <meta property="og:title" content="Hookwerk — Meta Ads für KMU">
+  <meta property="og:description" content="Meta Ads und Ad-Creatives aus einer Hand, für Schweizer KMU, die mit Facebook und Instagram neue Kunden gewinnen wollen.">
+  <meta property="og:url" content="https://hookwerk.ch/">
+  <meta property="og:locale" content="de_CH">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Hookwerk — Meta Ads für KMU">
+  <meta name="twitter:description" content="Meta Ads und Ad-Creatives aus einer Hand, für Schweizer KMU.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Hookwerk",
+    "url": "https://hookwerk.ch/",
+    "description": "Meta Ads und Ad-Creatives für Schweizer KMU",
+    "areaServed": "CH",
+    "address": { "@type": "PostalAddress", "addressCountry": "CH" },
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Meta Ads Kampagnen-Management" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ad-Creatives für Facebook und Instagram" } }
+    ]
+  }
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0c0d10;
+      --surface: #121419;
+      --surface2: #191c22;
+      --border: #262a32;
+      --accent: #c6f432;
+      --accent-soft: rgba(198,244,50,0.1);
+      --accent-line: rgba(198,244,50,0.28);
+      --on-accent: #0c0d10;
+      --text: #f2f3f5;
+      --muted: #969ca8;
+      --radius: 14px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; }
+
+    /* NAV */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.1rem 5%;
+      background: rgba(12,13,16,0.78);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.45rem;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .logo svg { width: 26px; height: 26px; }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.98rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--accent); }
+
+    .btn-primary, .nav-cta {
+      background: var(--accent);
+      color: var(--on-accent) !important;
+      font-weight: 600;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .nav-cta { padding: 0.55rem 1.3rem; font-size: 0.95rem !important; }
+
+    .btn-primary { padding: 0.95rem 2rem; display: inline-block; }
+
+    .btn-primary:hover, .nav-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 30px rgba(198,244,50,0.25);
+    }
+
+    .btn-outline {
+      color: var(--text);
+      padding: 0.95rem 2rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      border: 1px solid rgba(255,255,255,0.25);
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .btn-outline:hover { border-color: #fff; background: rgba(255,255,255,0.05); }
+
+    /* HERO */
+    #hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 4rem;
+      align-items: center;
+      padding: 8rem 5% 5rem;
+      background:
+        radial-gradient(circle at 80% 30%, rgba(198,244,50,0.08) 0%, transparent 45%),
+        var(--bg);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-line);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1.75rem;
+    }
+
+    h1 {
+      font-weight: 700;
+      font-size: clamp(2.6rem, 6vw, 4.8rem);
+      line-height: 1.02;
+      letter-spacing: -0.035em;
+      margin-bottom: 1.5rem;
+    }
+
+    h1 em { font-style: normal; color: var(--accent); }
+
+    .hero-sub {
+      color: #c4c8d0;
+      font-size: 1.15rem;
+      max-width: 48ch;
+      margin-bottom: 2.25rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.75rem;
+      list-style: none;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .hero-points li::before {
+      content: '✓';
+      color: var(--accent);
+      font-weight: 700;
+      margin-right: 0.45rem;
+    }
+
+    /* Ad mockup */
+    .ad-mock-wrap { position: relative; justify-self: center; }
+
+    .ad-mock {
+      width: min(340px, 100%);
+      background: #fff;
+      color: #1c1e21;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 40px 90px rgba(0,0,0,0.55);
+      transform: rotate(2deg);
+    }
+
+    .ad-head {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.85rem 1rem;
+    }
+
+    .ad-avatar {
+      width: 34px; height: 34px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f4b860, #e86a5a);
+    }
+
+    .ad-name { font-weight: 600; font-size: 0.85rem; line-height: 1.2; }
+    .ad-sponsored { font-size: 0.72rem; color: #65676b; }
+
+    .ad-text { padding: 0 1rem 0.75rem; font-size: 0.85rem; }
+
+    .ad-creative {
+      aspect-ratio: 4/5;
+      background:
+        radial-gradient(circle at 30% 25%, rgba(255,255,255,0.25), transparent 50%),
+        linear-gradient(160deg, #2b3a55 0%, #1a2233 60%, #0f141e 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.4rem;
+      color: #fff;
+    }
+
+    .ad-hook {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.75rem;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+    }
+
+    .ad-hook span {
+      background: var(--accent);
+      color: var(--on-accent);
+      padding: 0 0.25rem;
+    }
+
+    .ad-play {
+      align-self: center;
+      width: 58px; height: 58px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.18);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ad-play::after {
+      content: '';
+      border-left: 16px solid #fff;
+      border-top: 10px solid transparent;
+      border-bottom: 10px solid transparent;
+      margin-left: 4px;
+    }
+
+    .ad-caption { font-size: 0.8rem; opacity: 0.85; }
+
+    .ad-cta-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.85rem 1rem;
+      background: #f0f2f5;
+      font-size: 0.8rem;
+    }
+
+    .ad-cta-bar strong { display: block; font-size: 0.88rem; }
+
+    .ad-cta-btn {
+      background: #e4e6eb;
+      border-radius: 6px;
+      padding: 0.45rem 0.85rem;
+      font-weight: 600;
+      font-size: 0.82rem;
+    }
+
+    .chip {
+      position: absolute;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 0.55rem 0.9rem;
+      border-radius: 12px;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.45);
+      white-space: nowrap;
+    }
+
+    .chip b { color: var(--accent); font-weight: 600; }
+    .chip-1 { top: 42%; left: -24%; }
+    .chip-2 { bottom: 16%; right: -18%; }
+
+    /* SECTION COMMONS */
+    section { padding: 7rem 5%; }
+
+    h2 {
+      font-weight: 700;
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 1rem;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-width: 56ch;
+      margin-bottom: 3.5rem;
+      font-size: 1.05rem;
+    }
+
+    .label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    /* PROBLEM */
+    #problem { background: var(--surface); }
+
+    .problem-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .problem-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      background: var(--bg);
+    }
+
+    .problem-card h3 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .problem-card p { color: var(--muted); font-size: 0.95rem; }
+
+    .problem-x {
+      display: inline-flex;
+      width: 32px; height: 32px;
+      border-radius: 8px;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255,92,92,0.12);
+      color: #ff7a7a;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    /* SERVICES */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .service-card {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2.25rem;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .service-card:hover { border-color: var(--accent-line); transform: translateY(-4px); }
+
+    .service-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      color: var(--accent);
+      font-size: 0.95rem;
+      margin-bottom: 1.25rem;
+      display: block;
+    }
+
+    .service-card h3 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+    }
+
+    .service-card p { color: var(--muted); font-size: 0.95rem; }
+
+    .service-list {
+      list-style: none;
+      margin-top: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      font-size: 0.88rem;
+      color: #c4c8d0;
+    }
+
+    .service-list li::before {
+      content: '→';
+      color: var(--accent);
+      margin-right: 0.5rem;
+    }
+
+    /* CASES */
+    #cases { background: var(--surface); }
+
+    .cases-note {
+      display: inline-block;
+      font-size: 0.85rem;
+      color: var(--muted);
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+      padding: 0.6rem 0.9rem;
+      margin: -2rem 0 2.5rem;
+    }
+
+    .cases-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .case-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .case-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.25rem;
+      gap: 1rem;
+    }
+
+    .case-branch {
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+
+    .case-badge {
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-line);
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+    }
+
+    .case-card h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      line-height: 1.25;
+      margin-bottom: 0.75rem;
+    }
+
+    .case-card > p { color: var(--muted); font-size: 0.92rem; margin-bottom: 1.5rem; }
+
+    .case-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+      margin-top: auto;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .case-stat strong {
+      display: block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.2;
+    }
+
+    .case-stat span { font-size: 0.75rem; color: var(--muted); }
+
+    /* PROCESS */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+    }
+
+    .process-step {
+      padding-top: 1.25rem;
+      border-top: 2px solid var(--border);
+    }
+
+    .process-step:first-child { border-top-color: var(--accent); }
+
+    .process-number {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 2.4rem;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 0.9rem;
+      display: block;
+    }
+
+    .process-step h3 { font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem; }
+    .process-step p { color: var(--muted); font-size: 0.9rem; }
+
+    /* PRINCIPLES */
+    #principles { background: var(--surface); }
+
+    .principles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .principle {
+      background: var(--surface);
+      padding: 2rem;
+    }
+
+    .principle h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: 0.45rem; }
+    .principle p { color: var(--muted); font-size: 0.9rem; }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 780px;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface2);
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      padding: 1.25rem 1.5rem;
+      cursor: pointer;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 600;
+      font-size: 1.02rem;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .faq-item summary::-webkit-details-marker { display: none; }
+
+    .faq-item summary::after {
+      content: '+';
+      font-size: 1.4rem;
+      color: var(--accent);
+      flex-shrink: 0;
+      transition: transform 0.2s;
+    }
+
+    .faq-item[open] summary::after { transform: rotate(45deg); }
+
+    .faq-item p {
+      padding: 0 1.5rem 1.25rem;
+      color: var(--muted);
+      font-size: 0.93rem;
+      line-height: 1.65;
+    }
+
+    /* CTA BAND */
+    .cta-band {
+      background: var(--accent);
+      color: var(--on-accent);
+      text-align: center;
+      padding: 5.5rem 5%;
+    }
+
+    .cta-band h2 { color: var(--on-accent); margin-bottom: 0.75rem; }
+
+    .cta-band p {
+      max-width: 50ch;
+      margin: 0 auto 2rem;
+      font-size: 1.05rem;
+      opacity: 0.85;
+    }
+
+    .cta-band .btn-primary {
+      background: var(--on-accent);
+      color: var(--accent) !important;
+    }
+
+    /* CONTACT */
+    #contact { background: var(--surface); }
+
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 5rem;
+      align-items: start;
+    }
+
+    .contact-info p { color: var(--muted); margin-bottom: 1.5rem; }
+
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+      font-size: 0.95rem;
+      color: #c4c8d0;
+    }
+
+    .check-list li::before {
+      content: '✓';
+      color: var(--accent);
+      font-weight: 700;
+      margin-right: 0.6rem;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    input, textarea, select {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.85rem 1rem;
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.92rem;
+      width: 100%;
+      transition: border-color 0.2s;
+      outline: none;
+    }
+
+    input::placeholder, textarea::placeholder { color: var(--muted); }
+
+    input:focus, textarea:focus, select:focus { border-color: var(--accent); }
+
+    textarea { resize: vertical; min-height: 130px; }
+
+    select option { background: var(--surface2); }
+
+    .form-submit {
+      background: var(--accent);
+      color: var(--on-accent);
+      border: none;
+      padding: 0.95rem 2rem;
+      border-radius: 999px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      align-self: flex-start;
+    }
+
+    .form-submit:hover { transform: translateY(-1px); box-shadow: 0 10px 30px rgba(198,244,50,0.25); }
+
+    .form-hint { font-size: 0.8rem; color: var(--muted); }
+    .form-hint a { color: var(--muted); }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--muted);
+      font-size: 0.85rem;
+      background: var(--bg);
+    }
+
+    footer a { color: inherit; }
+
+    /* RESPONSIVE */
+    @media (max-width: 960px) {
+      #hero { grid-template-columns: 1fr; gap: 3.5rem; padding-top: 7.5rem; }
+      .chip-1 { left: -6%; }
+      .chip-2 { right: -6%; }
+    }
+
+    @media (max-width: 768px) {
+      nav { padding: 0.9rem 5%; }
+      .nav-links li:not(:last-child) { display: none; }
+      section { padding: 4.5rem 6%; }
+      #hero { padding: 7rem 6% 4rem; }
+      .chip { display: none; }
+      .case-stat strong { font-size: 1.1rem; white-space: nowrap; }
+      .contact-wrapper { grid-template-columns: 1fr; gap: 3rem; }
+      .form-row { grid-template-columns: 1fr; }
+      footer { flex-direction: column; gap: 0.5rem; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#hero" class="logo" aria-label="Hookwerk Startseite">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#c6f432" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="5" r="2.75"/><path d="M20 8v10a7.5 7.5 0 0 1-15 0v-3l4.5 3.5"/></g></svg>
+      hookwerk
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Leistungen</a></li>
+      <li><a href="#cases">Fallbeispiele</a></li>
+      <li><a href="#process">Ablauf</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact" class="nav-cta">Gratis Ads-Check</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div>
+      <span class="eyebrow">Meta Ads für Schweizer KMU</span>
+      <h1>Ads, die <em>Kunden</em> bringen. Nicht nur Likes.</h1>
+      <p class="hero-sub">
+        Wir planen, gestalten und optimieren Ihre Werbung auf Facebook und Instagram.
+        Kampagnen und Creatives aus einer Hand, damit Ihr Werbebudget zu Anfragen,
+        Buchungen und Verkäufen wird.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Kostenlosen Ads-Check anfragen</a>
+        <a href="#cases" class="btn-outline">Fallbeispiele ansehen</a>
+      </div>
+      <ul class="hero-points">
+        <li>Kampagnen &amp; Creatives aus einer Hand</li>
+        <li>Verständliches Reporting</li>
+        <li>Werbekonto bleibt Ihres</li>
+      </ul>
+    </div>
+
+    <div class="ad-mock-wrap" aria-hidden="true">
+      <div class="ad-mock">
+        <div class="ad-head">
+          <div class="ad-avatar"></div>
+          <div>
+            <div class="ad-name">Ihr Betrieb</div>
+            <div class="ad-sponsored">Gesponsert</div>
+          </div>
+        </div>
+        <div class="ad-text">Diese Woche noch Termine frei – jetzt in 30 Sekunden online buchen.</div>
+        <div class="ad-creative">
+          <div class="ad-hook">Noch <span>3 Termine</span> frei diese Woche?</div>
+          <div class="ad-play"></div>
+          <div class="ad-caption">Reel · 0:15</div>
+        </div>
+        <div class="ad-cta-bar">
+          <div><strong>Termin buchen</strong>ihr-betrieb.ch</div>
+          <div class="ad-cta-btn">Jetzt buchen</div>
+        </div>
+      </div>
+      <div class="chip chip-1"><b>Hook</b> in den ersten 3 Sekunden</div>
+      <div class="chip chip-2">Zielgruppe: <b>20 km</b> Umkreis</div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section id="problem">
+    <span class="label">Kennen Sie das?</span>
+    <h2>Werbung geschaltet.<br>Kaum Anfragen.</h2>
+    <p class="section-intro">
+      Viele KMU probieren Meta Ads aus und hören wieder auf, weil das Geld weg ist und nichts
+      zurückkommt. Meistens liegt es nicht an der Plattform, sondern an diesen drei Punkten.
+    </p>
+    <div class="problem-grid">
+      <div class="problem-card">
+        <div class="problem-x">✕</div>
+        <h3>Der «Beitrag bewerben»-Knopf</h3>
+        <p>Boosten bringt Reichweite und Likes, aber selten Kunden. Ohne Kampagnenziel, Tracking und Tests optimiert Meta auf das Falsche.</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-x">✕</div>
+        <h3>Creatives, die untergehen</h3>
+        <p>Im Feed entscheidet sich in drei Sekunden, ob jemand stehen bleibt. Ein Standardbild mit Logo wird einfach weggescrollt.</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-x">✕</div>
+        <h3>Keine Zeit, kein Überblick</h3>
+        <p>Werbeanzeigenmanager, Pixel, Zielgruppen, Auswertungen: Neben dem Tagesgeschäft bleibt dafür kaum Zeit.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <span class="label">Leistungen</span>
+    <h2>Alles, was gute<br>Meta Ads brauchen.</h2>
+    <p class="section-intro">
+      Von der Einrichtung bis zum monatlichen Report übernehmen wir die ganze Arbeit.
+      Sie konzentrieren sich auf Ihre Kunden.
+    </p>
+    <div class="services-grid">
+      <div class="service-card">
+        <span class="service-num">01</span>
+        <h3>Kampagnen-Setup</h3>
+        <p>Ein sauberes Fundament, damit Meta weiss, wen es erreichen soll und was ein Erfolg ist.</p>
+        <ul class="service-list">
+          <li>Business Manager &amp; Werbekonto</li>
+          <li>Pixel &amp; Conversion-Tracking</li>
+          <li>Zielgruppen &amp; Kampagnenstruktur</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <span class="service-num">02</span>
+        <h3>Ad-Creatives</h3>
+        <p>Videos und Bilder, die im Feed auffallen. Produziert von uns, gemacht für Facebook und Instagram.</p>
+        <ul class="service-list">
+          <li>Reels &amp; Kurzvideos</li>
+          <li>Bild- &amp; Karussell-Ads</li>
+          <li>Hooks, Texte &amp; Varianten</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <span class="service-num">03</span>
+        <h3>Optimierung &amp; Tests</h3>
+        <p>Wir testen laufend, was funktioniert, und verschieben das Budget dorthin, wo es am meisten bringt.</p>
+        <ul class="service-list">
+          <li>A/B-Tests von Creatives &amp; Texten</li>
+          <li>Budget-Steuerung</li>
+          <li>Retargeting</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <span class="service-num">04</span>
+        <h3>Reporting</h3>
+        <p>Jeden Monat ein klarer Bericht: was investiert wurde, was zurückkam und was wir als Nächstes tun.</p>
+        <ul class="service-list">
+          <li>Monatlicher Report</li>
+          <li>Kosten pro Anfrage / Buchung</li>
+          <li>Konkrete nächste Schritte</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section id="cases">
+    <span class="label">Fallbeispiele</span>
+    <h2>So kann das aussehen.</h2>
+    <p class="section-intro">
+      Drei typische Ausgangslagen von KMU und wie wir sie mit Meta Ads angehen würden.
+    </p>
+    <p class="cases-note">Hinweis: Fiktive Beispiele zur Veranschaulichung, keine echten Kundendaten.</p>
+    <div class="cases-grid">
+      <article class="case-card">
+        <div class="case-top">
+          <span class="case-branch">Coiffeur-Salon</span>
+          <span class="case-badge">Beispiel</span>
+        </div>
+        <h3>Mehr Online-Buchungen unter der Woche</h3>
+        <p>Vorher-Nachher-Reels mit klarem Hook, ausgespielt an Personen im Umkreis von 15 km. Retargeting für alle, die das Video zur Hälfte angesehen haben.</p>
+        <div class="case-stats">
+          <div class="case-stat"><strong>64</strong><span>Buchungen</span></div>
+          <div class="case-stat"><strong>CHF 9.40</strong><span>pro Buchung</span></div>
+          <div class="case-stat"><strong>6 Wo.</strong><span>Laufzeit</span></div>
+        </div>
+      </article>
+      <article class="case-card">
+        <div class="case-top">
+          <span class="case-branch">Fitnessstudio</span>
+          <span class="case-badge">Beispiel</span>
+        </div>
+        <h3>Probetrainings im Januar füllen</h3>
+        <p>Lead-Formular direkt in Instagram, drei Creative-Varianten im Test. Nach zwei Wochen ging das Budget komplett auf das stärkste Video.</p>
+        <div class="case-stats">
+          <div class="case-stat"><strong>112</strong><span>Anmeldungen</span></div>
+          <div class="case-stat"><strong>CHF 7.10</strong><span>pro Anmeldung</span></div>
+          <div class="case-stat"><strong>6 Wo.</strong><span>Laufzeit</span></div>
+        </div>
+      </article>
+      <article class="case-card">
+        <div class="case-top">
+          <span class="case-branch">Handwerksbetrieb</span>
+          <span class="case-badge">Beispiel</span>
+        </div>
+        <h3>Qualifizierte Offertanfragen statt Streuverlust</h3>
+        <p>Projektvideos aus echten Baustellen, kombiniert mit einem kurzen Anfrageformular mit Vorqualifizierung nach Budget und Region.</p>
+        <div class="case-stats">
+          <div class="case-stat"><strong>23</strong><span>Anfragen</span></div>
+          <div class="case-stat"><strong>CHF 52</strong><span>pro Anfrage</span></div>
+          <div class="case-stat"><strong>8 Wo.</strong><span>Laufzeit</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <span class="label">Ablauf</span>
+    <h2>In vier Schritten<br>zur ersten Kampagne.</h2>
+    <p class="section-intro">Klar strukturiert, ohne Fachchinesisch. Sie wissen jederzeit, woran wir arbeiten.</p>
+    <div class="process-grid">
+      <div class="process-step">
+        <span class="process-number">01</span>
+        <h3>Gratis Ads-Check</h3>
+        <p>Wir schauen uns Ihr Angebot, Ihre Zielgruppe und bisherige Werbung an und sagen Ihnen ehrlich, ob Meta Ads für Sie Sinn machen.</p>
+      </div>
+      <div class="process-step">
+        <span class="process-number">02</span>
+        <h3>Strategie &amp; Angebot</h3>
+        <p>Sie erhalten einen konkreten Plan mit Ziel, Budget-Empfehlung und einem transparenten Angebot.</p>
+      </div>
+      <div class="process-step">
+        <span class="process-number">03</span>
+        <h3>Creatives &amp; Launch</h3>
+        <p>Wir produzieren die Creatives, richten Tracking und Kampagnen ein und gehen live.</p>
+      </div>
+      <div class="process-step">
+        <span class="process-number">04</span>
+        <h3>Testen &amp; Skalieren</h3>
+        <p>Wir optimieren laufend, berichten monatlich und erhöhen das Budget erst, wenn die Zahlen stimmen.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRINCIPLES -->
+  <section id="principles">
+    <span class="label">Unsere Grundsätze</span>
+    <h2>Fair und transparent.</h2>
+    <p class="section-intro">So arbeiten wir mit jedem Kunden.</p>
+    <div class="principles-grid">
+      <div class="principle">
+        <h3>Ihr Werbekonto bleibt Ihres</h3>
+        <p>Konto, Daten und Zielgruppen gehören Ihnen. Wir arbeiten mit Zugriffsrechten, nicht mit Besitz.</p>
+      </div>
+      <div class="principle">
+        <h3>Budget geht direkt an Meta</h3>
+        <p>Das Werbebudget bezahlen Sie direkt an Meta. Unser Honorar ist davon klar getrennt.</p>
+      </div>
+      <div class="principle">
+        <h3>Zahlen statt Ausreden</h3>
+        <p>Wir messen, was zählt: Anfragen, Buchungen, Verkäufe. Nicht Likes und Reichweite.</p>
+      </div>
+      <div class="principle">
+        <h3>Ehrliche Einschätzung</h3>
+        <p>Wenn Meta Ads für Ihr Geschäft nicht passen, sagen wir es Ihnen im Ads-Check.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <span class="label">FAQ</span>
+    <h2>Häufige Fragen.</h2>
+    <p class="section-intro">Was KMU vor dem Start meistens wissen möchten.</p>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Was kostet die Zusammenarbeit?</summary>
+        <p>Die Kosten bestehen aus zwei Teilen: unserem Honorar für Setup, Creatives und Betreuung sowie Ihrem Werbebudget, das direkt an Meta geht. Nach dem Ads-Check erhalten Sie ein transparentes Angebot ohne versteckte Kosten.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Wie viel Werbebudget brauche ich?</summary>
+        <p>Das hängt von Ihrer Branche, Ihrer Region und Ihrem Ziel ab. Im Ads-Check geben wir Ihnen eine konkrete Empfehlung, mit der aussagekräftige Tests möglich sind, ohne Geld zu verbrennen.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Wann sehe ich erste Ergebnisse?</summary>
+        <p>Erste Daten gibt es meist nach wenigen Tagen. Bis eine Kampagne stabil und optimiert läuft, rechnen Sie mit einigen Wochen, denn Meta braucht Zeit zum Lernen und wir brauchen Daten für gute Entscheidungen.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Muss ich Bilder oder Videos liefern?</summary>
+        <p>Nein. Die Creatives produzieren wir selbst. Bestehendes Material wie Fotos, Logos oder Videos ist hilfreich und wird gerne eingebaut, ist aber keine Voraussetzung.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Was brauche ich, damit es losgehen kann?</summary>
+        <p>Eine Facebook-Seite und idealerweise ein Instagram-Profil. Werbekonto, Business Manager und Tracking richten wir bei Bedarf gemeinsam mit Ihnen ein.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Für welche Unternehmen eignet sich das?</summary>
+        <p>Besonders gut für lokale Dienstleister, Gastronomie, Fitness, Beauty, Handwerk und kleine Onlineshops, also überall dort, wo Kunden in Ihrer Region oder online gezielt erreicht werden können.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band">
+    <h2>Lohnen sich Meta Ads für Sie?</h2>
+    <p>Finden Sie es im kostenlosen Ads-Check heraus. Unverbindlich, mit ehrlicher Einschätzung und konkreten Empfehlungen.</p>
+    <a href="#contact" class="btn-primary">Ads-Check anfragen →</a>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <span class="label">Kontakt</span>
+        <h2>Kostenloser<br>Ads-Check.</h2>
+        <p>Erzählen Sie uns kurz von Ihrem Unternehmen. Wir melden uns innerhalb von 24 Stunden.</p>
+        <ul class="check-list">
+          <li>Analyse Ihrer Ausgangslage</li>
+          <li>Ehrliche Einschätzung des Potenzials</li>
+          <li>Empfehlung für Ziel &amp; Budget</li>
+          <li>Unverbindlich und kostenlos</li>
+        </ul>
+      </div>
+      <form action="https://formspree.io/f/mgojapye" method="POST" onsubmit="handleSubmit(event)">
+        <input type="hidden" name="_subject" value="Neue Anfrage über Hookwerk">
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Ihr Name" required>
+          <input type="email" name="email" placeholder="E-Mail-Adresse" required>
+        </div>
+        <div class="form-row">
+          <input type="text" name="firma" placeholder="Unternehmen" required>
+          <input type="text" name="website" placeholder="Website oder Instagram (optional)">
+        </div>
+        <select name="budget">
+          <option value="" disabled selected>Geplantes Werbebudget pro Monat</option>
+          <option>Unter CHF 500</option>
+          <option>CHF 500 – 1'500</option>
+          <option>CHF 1'500 – 5'000</option>
+          <option>Über CHF 5'000</option>
+          <option>Noch unklar</option>
+        </select>
+        <textarea name="nachricht" placeholder="Was möchten Sie mit Meta Ads erreichen?"></textarea>
+        <button type="submit" class="form-submit">Ads-Check anfragen →</button>
+        <p class="form-hint">Mit dem Absenden akzeptieren Sie unsere <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <a href="#hero" class="logo" aria-label="Hookwerk Startseite">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#c6f432" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="5" r="2.75"/><path d="M20 8v10a7.5 7.5 0 0 1-15 0v-3l4.5 3.5"/></g></svg>
+      hookwerk
+    </a>
+    <span>© 2026 Hookwerk · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+  </footer>
+
+  <script>
+    async function handleSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      const btn = form.querySelector('.form-submit');
+      btn.disabled = true;
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+        if (!res.ok) throw new Error('send failed');
+        btn.textContent = 'Gesendet! Wir melden uns bald.';
+      } catch (err) {
+        btn.textContent = 'Fehler — bitte erneut versuchen.';
+        btn.disabled = false;
+      }
+    }
+
+    // Subtle scroll fade-in
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(el => {
+        if (el.isIntersecting) {
+          el.target.style.opacity = '1';
+          el.target.style.transform = '';
+          observer.unobserve(el.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.problem-card, .service-card, .case-card, .process-step, .principle, .faq-item').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.5s ease, transform 0.5s ease, border-color 0.2s';
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
