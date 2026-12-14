@@ -9,12 +9,10 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Hookwerk">
   <meta property="og:title" content="Hookwerk — Mehr Kundenanfragen für KMU">
-  <meta property="og:description" content="Werbung auf Instagram und Facebook, die Ihnen neue Kunden bringt. Wir übernehmen alles, Sie kümmern sich um Ihre Kunden.">
+  <meta property="og:description" content="Werbung auf Instagram und Facebook, die Ihnen neue Kunden bringt. Wir übernehmen alles.">
   <meta property="og:url" content="https://hookwerk.ch/">
   <meta property="og:locale" content="de_CH">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Hookwerk — Mehr Kundenanfragen für KMU">
-  <meta name="twitter:description" content="Werbung auf Instagram und Facebook, die Ihnen neue Kunden bringt.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,11 +25,7 @@
     "url": "https://hookwerk.ch/",
     "description": "Werbung auf Instagram und Facebook für Schweizer KMU",
     "areaServed": "CH",
-    "address": { "@type": "PostalAddress", "addressCountry": "CH" },
-    "makesOffer": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Social-Media-Werbung für KMU" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Werbevideos und Werbebilder" } }
-    ]
+    "address": { "@type": "PostalAddress", "addressCountry": "CH" }
   }
   </script>
   <style>
@@ -74,7 +68,7 @@
       align-items: center;
       justify-content: space-between;
       padding: 1.1rem 5%;
-      background: rgba(12,13,16,0.78);
+      background: rgba(12,13,16,0.8);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
     }
@@ -110,69 +104,36 @@
 
     .nav-links a:hover { color: var(--accent); }
 
-    .btn-primary, .nav-cta {
+    .btn {
+      display: inline-block;
       background: var(--accent);
       color: var(--on-accent) !important;
       font-weight: 600;
       border-radius: 999px;
       text-decoration: none;
+      padding: 1rem 2.1rem;
       transition: transform 0.2s, box-shadow 0.2s;
     }
 
-    .nav-cta { padding: 0.55rem 1.3rem; font-size: 0.95rem !important; }
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 10px 30px rgba(198,244,50,0.25); }
 
-    .btn-primary { padding: 1rem 2.1rem; display: inline-block; }
-
-    .btn-primary:hover, .nav-cta:hover {
-      transform: translateY(-1px);
-      box-shadow: 0 10px 30px rgba(198,244,50,0.25);
-    }
-
-    .btn-outline {
-      color: var(--text);
-      padding: 1rem 2.1rem;
-      border-radius: 999px;
-      text-decoration: none;
-      font-weight: 600;
-      border: 1px solid rgba(255,255,255,0.25);
-      transition: border-color 0.2s, background 0.2s;
-    }
-
-    .btn-outline:hover { border-color: #fff; background: rgba(255,255,255,0.05); }
+    .nav-links .btn { padding: 0.55rem 1.3rem; font-size: 0.95rem; }
 
     /* HERO */
     #hero {
       min-height: 100vh;
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: 1.2fr 0.8fr;
       gap: 4rem;
       align-items: center;
       padding: 8rem 5% 5rem;
-      background:
-        radial-gradient(circle at 80% 35%, rgba(198,244,50,0.08) 0%, transparent 45%),
-        var(--bg);
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.82rem;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--accent);
-      background: var(--accent-soft);
-      border: 1px solid var(--accent-line);
-      padding: 0.35rem 0.85rem;
-      border-radius: 999px;
-      margin-bottom: 1.75rem;
+      background: radial-gradient(circle at 80% 35%, rgba(198,244,50,0.07) 0%, transparent 45%), var(--bg);
     }
 
     h1 {
       font-weight: 700;
-      font-size: clamp(2.6rem, 6vw, 4.8rem);
-      line-height: 1.02;
+      font-size: clamp(2.6rem, 5.6vw, 4.5rem);
+      line-height: 1.03;
       letter-spacing: -0.035em;
       margin-bottom: 1.5rem;
     }
@@ -181,39 +142,18 @@
 
     .hero-sub {
       color: var(--text2);
-      font-size: 1.18rem;
-      max-width: 46ch;
+      font-size: 1.2rem;
+      max-width: 44ch;
       margin-bottom: 2.25rem;
     }
 
-    .hero-actions {
-      display: flex;
-      gap: 1rem;
-      flex-wrap: wrap;
-      margin-bottom: 2rem;
-    }
-
-    .ticks {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem 1.75rem;
-      list-style: none;
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .ticks li::before {
-      content: '✓';
-      color: var(--accent);
-      font-weight: 700;
-      margin-right: 0.45rem;
-    }
+    .hero-note { margin-top: 1.1rem; color: var(--muted); font-size: 0.92rem; }
 
     /* Ad mockup */
     .ad-mock-wrap { position: relative; justify-self: center; }
 
     .ad-mock {
-      width: min(330px, 100%);
+      width: min(320px, 100%);
       background: #fff;
       color: #1c1e21;
       border-radius: 20px;
@@ -222,12 +162,7 @@
       transform: rotate(2deg);
     }
 
-    .ad-head {
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-      padding: 0.85rem 1rem;
-    }
+    .ad-head { display: flex; align-items: center; gap: 0.6rem; padding: 0.85rem 1rem; }
 
     .ad-avatar {
       width: 34px; height: 34px;
@@ -237,8 +172,6 @@
 
     .ad-name { font-weight: 600; font-size: 0.85rem; line-height: 1.2; }
     .ad-sponsored { font-size: 0.72rem; color: #65676b; }
-
-    .ad-text { padding: 0 1rem 0.75rem; font-size: 0.85rem; }
 
     .ad-creative {
       aspect-ratio: 4/5;
@@ -255,26 +188,22 @@
     .ad-hook {
       font-family: 'Space Grotesk', sans-serif;
       font-weight: 700;
-      font-size: 1.75rem;
+      font-size: 1.7rem;
       line-height: 1.05;
       letter-spacing: -0.02em;
     }
 
-    .ad-hook span {
-      background: var(--accent);
-      color: var(--on-accent);
-      padding: 0 0.25rem;
-    }
+    .ad-hook span { background: var(--accent); color: var(--on-accent); padding: 0 0.25rem; }
 
     .ad-play {
       align-self: center;
       width: 58px; height: 58px;
       border-radius: 50%;
       background: rgba(255,255,255,0.18);
-      backdrop-filter: blur(6px);
       display: flex;
       align-items: center;
       justify-content: center;
+      margin-bottom: 2rem;
     }
 
     .ad-play::after {
@@ -284,8 +213,6 @@
       border-bottom: 10px solid transparent;
       margin-left: 4px;
     }
-
-    .ad-caption { font-size: 0.8rem; opacity: 0.85; }
 
     .ad-cta-bar {
       display: flex;
@@ -308,22 +235,23 @@
 
     .notif {
       position: absolute;
+      bottom: 16%; left: -24%;
       display: flex;
       align-items: center;
       gap: 0.7rem;
-      background: rgba(25,28,34,0.96);
+      background: rgba(25,28,34,0.97);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 0.7rem 0.95rem;
+      padding: 0.75rem 1rem;
       box-shadow: 0 18px 45px rgba(0,0,0,0.5);
       font-size: 0.8rem;
       line-height: 1.3;
       white-space: nowrap;
       opacity: 0;
-      animation: pop 0.6s ease forwards;
+      animation: pop 0.6s ease 0.8s forwards;
     }
 
-    .notif b { display: block; color: var(--text); font-size: 0.84rem; }
+    .notif b { display: block; font-size: 0.86rem; }
     .notif span { color: var(--muted); }
 
     .notif-icon {
@@ -335,23 +263,19 @@
       align-items: center;
       justify-content: center;
       font-weight: 700;
-      flex-shrink: 0;
     }
 
-    .notif-1 { top: 8%; right: -16%; animation-delay: 0.8s; }
-    .notif-2 { bottom: 20%; left: -22%; animation-delay: 1.6s; }
-
     @keyframes pop {
-      from { opacity: 0; transform: translateY(10px) scale(0.96); }
+      from { opacity: 0; transform: translateY(10px); }
       to { opacity: 1; transform: none; }
     }
 
-    /* SECTION COMMONS */
+    /* SECTIONS */
     section { padding: 7rem 5%; }
 
     h2 {
       font-weight: 700;
-      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      font-size: clamp(2rem, 4vw, 3rem);
       line-height: 1.08;
       letter-spacing: -0.03em;
       margin-bottom: 1rem;
@@ -359,234 +283,80 @@
 
     .section-intro {
       color: var(--muted);
-      max-width: 58ch;
+      max-width: 54ch;
       margin-bottom: 3.5rem;
       font-size: 1.08rem;
     }
 
-    .label {
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 1rem;
-      display: block;
-    }
+    /* HOW */
+    #how { background: var(--surface); }
 
-    .center { text-align: center; }
-    .center .section-intro { margin-left: auto; margin-right: auto; }
-
-    /* PROBLEM */
-    #problem { background: var(--surface); }
-
-    .problem-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .problem-card {
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 2rem;
-      background: var(--bg);
-    }
-
-    .problem-card .q {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.2rem;
-      font-weight: 600;
-      line-height: 1.3;
-      margin-bottom: 0.6rem;
-    }
-
-    .problem-card p { color: var(--muted); font-size: 0.95rem; }
-
-    .problem-answer {
-      margin-top: 2.5rem;
-      font-size: 1.15rem;
-      color: var(--text2);
-      max-width: 60ch;
-    }
-
-    .problem-answer strong { color: var(--accent); font-weight: 600; }
-
-    /* HOW IT WORKS */
-    .how-grid {
+    .steps {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 1.5rem;
-      position: relative;
     }
 
-    .how-step {
-      background: var(--surface2);
+    .step {
+      background: var(--bg);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 2.25rem;
-      position: relative;
     }
 
-    .how-icon {
-      width: 56px; height: 56px;
-      border-radius: 14px;
-      background: var(--accent-soft);
-      border: 1px solid var(--accent-line);
-      display: flex;
+    .step-num {
+      display: inline-flex;
+      width: 40px; height: 40px;
+      border-radius: 50%;
       align-items: center;
       justify-content: center;
-      margin-bottom: 1.5rem;
-    }
-
-    .how-icon svg { width: 28px; height: 28px; }
-
-    .how-step h3 { font-size: 1.3rem; font-weight: 600; margin-bottom: 0.6rem; }
-    .how-step p { color: var(--muted); font-size: 0.97rem; }
-
-    .how-num {
-      position: absolute;
-      top: 1.75rem; right: 1.75rem;
-      font-family: 'Space Grotesk', sans-serif;
-      font-weight: 700;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    /* SPLIT: WE / YOU */
-    #split { background: var(--surface); }
-
-    .split-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr;
-      gap: 1.5rem;
-    }
-
-    .split-card {
-      border-radius: var(--radius);
-      padding: 2.5rem;
-      border: 1px solid var(--border);
-      background: var(--bg);
-    }
-
-    .split-card.we {
-      border-color: var(--accent-line);
-      background: linear-gradient(160deg, rgba(198,244,50,0.07), transparent 60%), var(--bg);
-    }
-
-    .split-card h3 {
-      font-size: 1.4rem;
-      font-weight: 600;
-      margin-bottom: 1.5rem;
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-    }
-
-    .split-tag {
-      font-family: 'Inter', sans-serif;
-      font-size: 0.72rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      padding: 0.2rem 0.6rem;
-      border-radius: 999px;
       background: var(--accent);
       color: var(--on-accent);
-    }
-
-    .split-tag.muted { background: var(--surface2); color: var(--muted); border: 1px solid var(--border); }
-
-    .split-list {
-      list-style: none;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.85rem 1.5rem;
-    }
-
-    .split-card.you .split-list { grid-template-columns: 1fr; }
-
-    .split-list li {
-      display: flex;
-      gap: 0.6rem;
-      color: var(--text2);
-      font-size: 0.97rem;
-    }
-
-    .split-list li::before {
-      content: '✓';
-      color: var(--accent);
+      font-family: 'Space Grotesk', sans-serif;
       font-weight: 700;
-      flex-shrink: 0;
+      margin-bottom: 1.5rem;
     }
 
-    .split-card.you .split-list li::before { content: '→'; color: var(--muted); }
+    .step h3 { font-size: 1.3rem; font-weight: 600; margin-bottom: 0.6rem; }
+    .step p { color: var(--muted); }
 
-    .split-note { margin-top: 1.75rem; color: var(--muted); font-size: 0.9rem; }
-
-    /* INDUSTRIES */
-    .industry-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-      gap: 1rem;
+    .effort {
+      margin-top: 2.5rem;
+      color: var(--text2);
+      font-size: 1.08rem;
     }
 
-    .industry {
-      background: var(--surface2);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.5rem;
-      transition: border-color 0.2s, transform 0.2s;
-    }
-
-    .industry:hover { border-color: var(--accent-line); transform: translateY(-3px); }
-
-    .industry-emoji { font-size: 1.8rem; margin-bottom: 0.75rem; display: block; }
-    .industry h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: 0.3rem; }
-    .industry p { color: var(--muted); font-size: 0.85rem; }
-
-    .industry-more {
-      margin-top: 1.75rem;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .industry-more a { color: var(--accent); }
+    .effort strong { color: var(--accent); font-weight: 600; }
 
     /* CASES */
-    #cases { background: var(--surface); }
-
-    .cases-note {
-      display: inline-block;
-      font-size: 0.85rem;
-      color: var(--muted);
-      border: 1px dashed var(--border);
-      border-radius: 10px;
-      padding: 0.6rem 0.9rem;
-      margin: -2rem 0 2.5rem;
+    .industries {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: -1.75rem 0 3rem;
     }
 
-    .cases-grid {
+    .industries span {
+      font-size: 0.88rem;
+      color: var(--text2);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.35rem 0.9rem;
+    }
+
+    .cases {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(3, 1fr);
       gap: 1.5rem;
     }
 
-    .case-card {
-      background: var(--bg);
+    .case {
+      background: var(--surface2);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 2rem;
       display: flex;
       flex-direction: column;
-    }
-
-    .case-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 1.25rem;
-      gap: 1rem;
     }
 
     .case-branch {
@@ -595,28 +365,11 @@
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--muted);
+      margin-bottom: 1rem;
     }
 
-    .case-badge {
-      font-size: 0.7rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent);
-      background: var(--accent-soft);
-      border: 1px solid var(--accent-line);
-      padding: 0.2rem 0.6rem;
-      border-radius: 999px;
-    }
-
-    .case-card h3 {
-      font-size: 1.25rem;
-      font-weight: 600;
-      line-height: 1.25;
-      margin-bottom: 0.75rem;
-    }
-
-    .case-card > p { color: var(--muted); font-size: 0.93rem; margin-bottom: 1.5rem; }
+    .case h3 { font-size: 1.2rem; font-weight: 600; line-height: 1.3; margin-bottom: 0.6rem; }
+    .case p { color: var(--muted); font-size: 0.93rem; margin-bottom: 1.5rem; }
 
     .case-result {
       margin-top: auto;
@@ -625,7 +378,6 @@
       display: flex;
       align-items: baseline;
       gap: 0.75rem;
-      flex-wrap: wrap;
     }
 
     .case-result strong {
@@ -638,65 +390,13 @@
 
     .case-result span { color: var(--text2); font-size: 0.92rem; }
 
-    /* PROCESS */
-    .process-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 2rem;
-    }
-
-    .process-step {
-      padding-top: 1.25rem;
-      border-top: 2px solid var(--border);
-    }
-
-    .process-step:first-child { border-top-color: var(--accent); }
-
-    .process-number {
-      font-family: 'Space Grotesk', sans-serif;
-      font-weight: 700;
-      font-size: 2.4rem;
-      color: var(--accent);
-      line-height: 1;
-      margin-bottom: 0.9rem;
-      display: block;
-    }
-
-    .process-step h3 { font-size: 1.15rem; font-weight: 600; margin-bottom: 0.5rem; }
-    .process-step p { color: var(--muted); font-size: 0.93rem; }
-
-    .process-cta { margin-top: 3.5rem; }
-
-    /* PRINCIPLES */
-    #principles { background: var(--surface); }
-
-    .principles-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 1px;
-      background: var(--border);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-    }
-
-    .principle {
-      background: var(--surface);
-      padding: 2rem;
-    }
-
-    .principle h3 { font-size: 1.08rem; font-weight: 600; margin-bottom: 0.45rem; }
-    .principle p { color: var(--muted); font-size: 0.92rem; }
+    .cases-note { margin-top: 1.5rem; color: var(--muted); font-size: 0.85rem; }
 
     /* FAQ */
-    .faq-wrap {
-      display: grid;
-      grid-template-columns: 0.8fr 1.2fr;
-      gap: 4rem;
-      align-items: start;
-    }
+    #faq { background: var(--surface); }
 
     .faq-list {
+      max-width: 780px;
       display: flex;
       flex-direction: column;
       gap: 0.75rem;
@@ -705,8 +405,7 @@
     .faq-item {
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      background: var(--surface2);
-      overflow: hidden;
+      background: var(--bg);
     }
 
     .faq-item summary {
@@ -714,10 +413,9 @@
       cursor: pointer;
       font-family: 'Space Grotesk', sans-serif;
       font-weight: 600;
-      font-size: 1.04rem;
+      font-size: 1.05rem;
       list-style: none;
       display: flex;
-      align-items: center;
       justify-content: space-between;
       gap: 1rem;
     }
@@ -727,106 +425,45 @@
     .faq-item summary::after {
       content: '+';
       font-size: 1.4rem;
+      line-height: 1;
       color: var(--accent);
-      flex-shrink: 0;
       transition: transform 0.2s;
     }
 
     .faq-item[open] summary::after { transform: rotate(45deg); }
 
-    .faq-item p {
-      padding: 0 1.5rem 1.25rem;
-      color: var(--muted);
-      font-size: 0.95rem;
-      line-height: 1.65;
-    }
-
-    /* CTA BAND */
-    .cta-band {
-      background: var(--accent);
-      color: var(--on-accent);
-      text-align: center;
-      padding: 5.5rem 5%;
-    }
-
-    .cta-band h2 { color: var(--on-accent); margin-bottom: 0.75rem; }
-
-    .cta-band p {
-      max-width: 50ch;
-      margin: 0 auto 2rem;
-      font-size: 1.08rem;
-      opacity: 0.85;
-    }
-
-    .cta-band .btn-primary {
-      background: var(--on-accent);
-      color: var(--accent) !important;
-    }
+    .faq-item p { padding: 0 1.5rem 1.25rem; color: var(--muted); }
 
     /* CONTACT */
-    #contact { background: var(--surface); }
-
     .contact-wrapper {
       display: grid;
-      grid-template-columns: 1fr 1.4fr;
+      grid-template-columns: 1fr 1.3fr;
       gap: 5rem;
       align-items: start;
     }
 
-    .contact-info p { color: var(--muted); margin-bottom: 1.5rem; font-size: 1.05rem; }
+    .contact-info p { color: var(--muted); font-size: 1.08rem; }
 
-    .check-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 0.7rem;
-      font-size: 0.97rem;
-      color: var(--text2);
-    }
+    form { display: flex; flex-direction: column; gap: 1rem; }
 
-    .check-list li::before {
-      content: '✓';
-      color: var(--accent);
-      font-weight: 700;
-      margin-right: 0.6rem;
-    }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 
-    form {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 2rem;
-    }
-
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1rem;
-    }
-
-    input, textarea, select {
+    input, textarea {
       background: var(--surface2);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 0.85rem 1rem;
+      padding: 0.9rem 1rem;
       color: var(--text);
       font-family: 'Inter', sans-serif;
       font-size: 0.95rem;
       width: 100%;
-      transition: border-color 0.2s;
       outline: none;
+      transition: border-color 0.2s;
     }
 
     input::placeholder, textarea::placeholder { color: var(--muted); }
-
-    input:focus, textarea:focus, select:focus { border-color: var(--accent); }
-
+    input:focus, textarea:focus { border-color: var(--accent); }
     textarea { resize: vertical; min-height: 120px; }
-
-    select option { background: var(--surface2); }
 
     .form-submit {
       background: var(--accent);
@@ -855,32 +492,16 @@
       justify-content: space-between;
       color: var(--muted);
       font-size: 0.85rem;
-      background: var(--bg);
     }
 
     footer a { color: inherit; }
 
-    /* MOBILE STICKY CTA */
-    .mobile-cta {
-      display: none;
-      position: fixed;
-      left: 1rem; right: 1rem; bottom: 1rem;
-      z-index: 90;
-      text-align: center;
-      box-shadow: 0 12px 35px rgba(0,0,0,0.5);
-      transition: opacity 0.25s, transform 0.25s;
-    }
-
-    .mobile-cta.hidden { opacity: 0; transform: translateY(20px); pointer-events: none; }
-
     /* RESPONSIVE */
     @media (max-width: 960px) {
-      #hero { grid-template-columns: 1fr; gap: 3.5rem; padding-top: 7.5rem; }
-      .notif-1 { right: -6%; }
-      .notif-2 { left: -6%; }
-      .how-grid { grid-template-columns: 1fr; }
-      .split-grid { grid-template-columns: 1fr; }
-      .faq-wrap { grid-template-columns: 1fr; gap: 1rem; }
+      #hero { grid-template-columns: 1fr; gap: 3.5rem; }
+      .notif { left: -6%; }
+      .steps, .cases { grid-template-columns: 1fr; }
+      .contact-wrapper { grid-template-columns: 1fr; gap: 2.5rem; }
     }
 
     @media (max-width: 768px) {
@@ -888,20 +509,14 @@
       .nav-links li:not(:last-child) { display: none; }
       section { padding: 4.5rem 6%; }
       #hero { padding: 7rem 6% 4rem; }
-      .notif-1 { right: -2%; top: 4%; }
-      .notif-2 { left: -2%; }
-      .split-list { grid-template-columns: 1fr; }
-      .contact-wrapper { grid-template-columns: 1fr; gap: 3rem; }
+      .notif { left: -2%; }
       .form-row { grid-template-columns: 1fr; }
-      form { padding: 1.5rem; }
-      footer { flex-direction: column; gap: 0.5rem; text-align: center; padding-bottom: 6rem; }
-      .mobile-cta { display: block; }
+      footer { flex-direction: column; gap: 0.5rem; text-align: center; }
     }
   </style>
 </head>
 <body>
 
-  <!-- NAV -->
   <nav>
     <a href="#hero" class="logo" aria-label="Hookwerk Startseite">
       <svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#c6f432" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="5" r="2.75"/><path d="M20 8v10a7.5 7.5 0 0 1-15 0v-3l4.5 3.5"/></g></svg>
@@ -909,32 +524,22 @@
     </a>
     <ul class="nav-links">
       <li><a href="#how">So funktioniert's</a></li>
-      <li><a href="#industries">Branchen</a></li>
       <li><a href="#cases">Beispiele</a></li>
       <li><a href="#faq">Fragen</a></li>
-      <li><a href="#contact" class="nav-cta">Erstgespräch</a></li>
+      <li><a href="#contact" class="btn">Erstgespräch</a></li>
     </ul>
   </nav>
 
   <!-- HERO -->
   <section id="hero">
     <div>
-      <span class="eyebrow">Für Schweizer KMU</span>
-      <h1>Mehr Kunden&shy;anfragen. <em>Ohne</em> dass Sie sich darum kümmern müssen.</h1>
+      <h1>Mehr Kunden&shy;anfragen. <em>Ohne</em> Aufwand für Sie.</h1>
       <p class="hero-sub">
         Wir machen Werbung auf Instagram und Facebook, die Menschen in Ihrer Region
-        auf Ihr Geschäft aufmerksam macht. Vom Video bis zur Auswertung übernehmen wir alles.
-        Sie kümmern sich um Ihre neuen Kunden.
+        zu Ihren Kunden macht. Wir übernehmen alles, Sie kümmern sich um die neuen Anfragen.
       </p>
-      <div class="hero-actions">
-        <a href="#contact" class="btn-primary">Kostenloses Erstgespräch</a>
-        <a href="#how" class="btn-outline">So funktioniert's</a>
-      </div>
-      <ul class="ticks">
-        <li>Kostenlos &amp; unverbindlich</li>
-        <li>Keine Vorkenntnisse nötig</li>
-        <li>Antwort innert 24 Stunden</li>
-      </ul>
+      <a href="#contact" class="btn">Kostenloses Erstgespräch</a>
+      <p class="hero-note">Unverbindlich · Antwort innert 24 Stunden</p>
     </div>
 
     <div class="ad-mock-wrap" aria-hidden="true">
@@ -946,288 +551,106 @@
             <div class="ad-sponsored">Gesponsert</div>
           </div>
         </div>
-        <div class="ad-text">Diese Woche noch Termine frei – jetzt in 30 Sekunden online buchen.</div>
         <div class="ad-creative">
           <div class="ad-hook">Noch <span>3 Termine</span> frei diese Woche?</div>
           <div class="ad-play"></div>
-          <div class="ad-caption">Reel · 0:15</div>
         </div>
         <div class="ad-cta-bar">
           <div><strong>Termin buchen</strong>ihr-betrieb.ch</div>
           <div class="ad-cta-btn">Jetzt buchen</div>
         </div>
       </div>
-      <div class="notif notif-1">
+      <div class="notif">
         <div class="notif-icon">✓</div>
         <div><b>Neue Buchung</b><span>Donnerstag, 14:30 Uhr</span></div>
       </div>
-      <div class="notif notif-2">
-        <div class="notif-icon">✉</div>
-        <div><b>Neue Anfrage</b><span>«Haben Sie nächste Woche Zeit?»</span></div>
-      </div>
     </div>
   </section>
 
-  <!-- PROBLEM -->
-  <section id="problem">
-    <span class="label">Kommt Ihnen das bekannt vor?</span>
-    <h2>Gutes Angebot.<br>Zu wenig Anfragen.</h2>
-    <p class="section-intro">
-      Die meisten KMU, mit denen wir sprechen, sind richtig gut in dem, was sie tun.
-      Nur wissen das zu wenig Leute.
-    </p>
-    <div class="problem-grid">
-      <div class="problem-card">
-        <div class="q">«Wir leben von Empfehlungen.»</div>
-        <p>Das ist ein gutes Zeichen. Aber Empfehlungen kann man nicht planen, und in ruhigen Wochen fehlen sie genau dann, wenn man sie braucht.</p>
-      </div>
-      <div class="problem-card">
-        <div class="q">«Posten bringt nichts.»</div>
-        <p>Regelmässig Beiträge zu machen kostet viel Zeit. Gesehen werden sie trotzdem fast nur von Leuten, die Sie schon kennen.</p>
-      </div>
-      <div class="problem-card">
-        <div class="q">«Werbung haben wir mal probiert.»</div>
-        <p>Ein Beitrag hervorgehoben, ein paar Likes bekommen, aber keine Kunden. Das liegt selten an der Idee, sondern an der Umsetzung.</p>
-      </div>
-    </div>
-    <p class="problem-answer">
-      Die Lösung: <strong>Werbung, die gezielt neue Kunden in Ihrer Region erreicht</strong>, gemacht von Leuten, die das jeden Tag tun.
-    </p>
-  </section>
-
-  <!-- HOW IT WORKS -->
+  <!-- HOW -->
   <section id="how">
-    <span class="label">So funktioniert's</span>
-    <h2>Einfach erklärt,<br>in drei Schritten.</h2>
-    <p class="section-intro">
-      Fast alle Ihre Kunden sind täglich auf Instagram oder Facebook. Genau dort zeigen wir ihnen Ihr Angebot.
-    </p>
-    <div class="how-grid">
-      <div class="how-step">
-        <span class="how-num">01</span>
-        <div class="how-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#c6f432" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg>
-        </div>
-        <h3>Wir gestalten Ihre Werbung</h3>
-        <p>Kurze Videos und Bilder, die im Handy auffallen und in wenigen Sekunden zeigen, warum man zu Ihnen kommen sollte.</p>
+    <h2>So funktioniert's.</h2>
+    <p class="section-intro">Ihre Kunden sind täglich auf Instagram und Facebook. Genau dort zeigen wir ihnen Ihr Angebot.</p>
+    <div class="steps">
+      <div class="step">
+        <span class="step-num">1</span>
+        <h3>Wir lernen uns kennen</h3>
+        <p>In einem kostenlosen Gespräch von rund 20 Minuten erfahren wir, was Sie anbieten und wen Sie erreichen möchten.</p>
       </div>
-      <div class="how-step">
-        <span class="how-num">02</span>
-        <div class="how-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#c6f432" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
-        </div>
-        <h3>Die richtigen Leute sehen sie</h3>
-        <p>Ihre Werbung erscheint bei Menschen in Ihrer Region, die zu Ihren Kunden passen, während sie durch Instagram und Facebook scrollen.</p>
+      <div class="step">
+        <span class="step-num">2</span>
+        <h3>Wir machen die Werbung</h3>
+        <p>Wir gestalten Videos und Bilder, richten alles ein und zeigen Ihre Werbung den passenden Menschen in Ihrer Region.</p>
       </div>
-      <div class="how-step">
-        <span class="how-num">03</span>
-        <div class="how-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#c6f432" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H7l-3 3z"/><path d="M8 9h8M8 12h5"/></svg>
-        </div>
-        <h3>Interessierte melden sich</h3>
-        <p>Per Anruf, Nachricht, Formular oder Online-Buchung. Sie bekommen die Anfragen direkt und kümmern sich um den Rest.</p>
+      <div class="step">
+        <span class="step-num">3</span>
+        <h3>Sie bekommen Anfragen</h3>
+        <p>Interessierte melden sich direkt bei Ihnen. Jeden Monat erfahren Sie in einfachen Worten, was die Werbung gebracht hat.</p>
       </div>
     </div>
-  </section>
-
-  <!-- SPLIT -->
-  <section id="split">
-    <span class="label">Ihr Aufwand</span>
-    <h2>Wir machen die Arbeit.<br>Sie bekommen die Kunden.</h2>
-    <p class="section-intro">Sie brauchen kein Fachwissen und keine Zeit für Social Media. So ist die Arbeit aufgeteilt:</p>
-    <div class="split-grid">
-      <div class="split-card we">
-        <h3>Das übernehmen wir <span class="split-tag">Hookwerk</span></h3>
-        <ul class="split-list">
-          <li>Planung: wen wir erreichen und womit</li>
-          <li>Videos, Bilder und Werbetexte</li>
-          <li>Die gesamte technische Einrichtung</li>
-          <li>Werbung schalten und laufend verbessern</li>
-          <li>Budget so einsetzen, dass es sich lohnt</li>
-          <li>Monatlicher Bericht in verständlicher Sprache</li>
-        </ul>
-      </div>
-      <div class="split-card you">
-        <h3>Das machen Sie <span class="split-tag muted">Sie</span></h3>
-        <ul class="split-list">
-          <li>Ein Gespräch über Ihr Geschäft und Ihre Ziele</li>
-          <li>Ab und zu ein Foto oder Video vom Handy (wenn Sie möchten)</li>
-          <li>Neue Anfragen beantworten</li>
-        </ul>
-        <p class="split-note">Keine Fotoshootings nötig, keine Software zu lernen.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- INDUSTRIES -->
-  <section id="industries">
-    <span class="label">Branchen</span>
-    <h2>Für Betriebe, die vor Ort<br>Kunden gewinnen wollen.</h2>
-    <p class="section-intro">Besonders gut funktioniert unsere Werbung für lokale Dienstleister und Geschäfte.</p>
-    <div class="industry-grid">
-      <div class="industry"><span class="industry-emoji">💇</span><h3>Coiffeur &amp; Beauty</h3><p>Mehr Online-Buchungen, auch unter der Woche</p></div>
-      <div class="industry"><span class="industry-emoji">🏋️</span><h3>Fitness &amp; Sport</h3><p>Probetrainings und neue Mitglieder</p></div>
-      <div class="industry"><span class="industry-emoji">🔨</span><h3>Handwerk</h3><p>Offertanfragen aus der Region</p></div>
-      <div class="industry"><span class="industry-emoji">🍽️</span><h3>Gastronomie</h3><p>Reservationen und Events füllen</p></div>
-      <div class="industry"><span class="industry-emoji">🩺</span><h3>Praxen &amp; Therapie</h3><p>Neue Patientinnen und Patienten</p></div>
-      <div class="industry"><span class="industry-emoji">🛍️</span><h3>Läden &amp; Onlineshops</h3><p>Mehr Besucher und Verkäufe</p></div>
-    </div>
-    <p class="industry-more">Ihre Branche ist nicht dabei? <a href="#contact">Fragen Sie uns einfach</a>, wir sagen Ihnen ehrlich, ob es passt.</p>
+    <p class="effort">Ihr Aufwand: <strong>ein Gespräch und Ihr OK.</strong> Kein Fachwissen, keine Software, keine Fotoshootings.</p>
   </section>
 
   <!-- CASES -->
   <section id="cases">
-    <span class="label">Beispiele</span>
     <h2>So kann das aussehen.</h2>
-    <p class="section-intro">Drei typische Situationen von KMU und was Werbung auf Instagram und Facebook dort bewirken kann.</p>
-    <p class="cases-note">Hinweis: Fiktive Beispiele zur Veranschaulichung, keine echten Kundendaten.</p>
-    <div class="cases-grid">
-      <article class="case-card">
-        <div class="case-top">
-          <span class="case-branch">Coiffeur-Salon</span>
-          <span class="case-badge">Beispiel</span>
-        </div>
+    <p class="section-intro">Für lokale Betriebe, die mehr Kunden aus ihrer Region wollen.</p>
+    <div class="industries">
+      <span>Coiffeur &amp; Beauty</span><span>Fitness</span><span>Handwerk</span><span>Gastronomie</span><span>Praxen</span><span>Läden</span>
+    </div>
+    <div class="cases">
+      <article class="case">
+        <div class="case-branch">Coiffeur-Salon · Beispiel</div>
         <h3>Unter der Woche waren zu viele Termine frei.</h3>
-        <p>Kurze Vorher-Nachher-Videos, gezeigt an Menschen im Umkreis von 15 km. Wer sich interessiert, bucht direkt online.</p>
+        <p>Kurze Vorher-Nachher-Videos für Menschen im Umkreis von 15 km, mit direkter Online-Buchung.</p>
         <div class="case-result"><strong>64</strong><span>neue Buchungen in 6 Wochen</span></div>
       </article>
-      <article class="case-card">
-        <div class="case-top">
-          <span class="case-branch">Fitnessstudio</span>
-          <span class="case-badge">Beispiel</span>
-        </div>
+      <article class="case">
+        <div class="case-branch">Fitnessstudio · Beispiel</div>
         <h3>Im Januar sollten neue Mitglieder kommen.</h3>
-        <p>Ein Angebot für ein kostenloses Probetraining. Anmelden geht mit zwei Klicks direkt in Instagram.</p>
+        <p>Ein kostenloses Probetraining als Angebot, Anmeldung mit zwei Klicks direkt in Instagram.</p>
         <div class="case-result"><strong>112</strong><span>Anmeldungen zum Probetraining</span></div>
       </article>
-      <article class="case-card">
-        <div class="case-top">
-          <span class="case-branch">Handwerksbetrieb</span>
-          <span class="case-badge">Beispiel</span>
-        </div>
+      <article class="case">
+        <div class="case-branch">Handwerksbetrieb · Beispiel</div>
         <h3>Zu viele Anfragen passten nicht zum Betrieb.</h3>
         <p>Videos von echten Projekten und ein kurzes Formular, das gleich nach Region und Budget fragt.</p>
         <div class="case-result"><strong>23</strong><span>passende Offertanfragen in 8 Wochen</span></div>
       </article>
     </div>
-  </section>
-
-  <!-- PROCESS -->
-  <section id="process">
-    <span class="label">Ablauf</span>
-    <h2>So starten wir<br>zusammen.</h2>
-    <p class="section-intro">Klar und ohne Fachchinesisch. Sie wissen jederzeit, woran wir arbeiten.</p>
-    <div class="process-grid">
-      <div class="process-step">
-        <span class="process-number">01</span>
-        <h3>Kostenloses Erstgespräch</h3>
-        <p>Rund 20 Minuten am Telefon oder per Video. Wir lernen Ihr Geschäft kennen und sagen Ihnen ehrlich, ob Werbung bei Ihnen Sinn macht.</p>
-      </div>
-      <div class="process-step">
-        <span class="process-number">02</span>
-        <h3>Klares Angebot</h3>
-        <p>Sie erhalten einen Plan mit Ziel, empfohlenem Werbebudget und unserem Preis. Ohne Kleingedrucktes.</p>
-      </div>
-      <div class="process-step">
-        <span class="process-number">03</span>
-        <h3>Start der Werbung</h3>
-        <p>Wir produzieren Videos und Bilder, richten alles ein und schalten die Werbung. Sie geben vorher Ihr OK.</p>
-      </div>
-      <div class="process-step">
-        <span class="process-number">04</span>
-        <h3>Verbessern &amp; wachsen</h3>
-        <p>Wir schauen laufend, was am besten funktioniert, und berichten Ihnen jeden Monat verständlich, was es gebracht hat.</p>
-      </div>
-    </div>
-    <div class="process-cta"><a href="#contact" class="btn-primary">Erstgespräch vereinbaren</a></div>
-  </section>
-
-  <!-- PRINCIPLES -->
-  <section id="principles">
-    <span class="label">Unser Versprechen</span>
-    <h2>Fair und transparent.</h2>
-    <p class="section-intro">So arbeiten wir mit jedem Kunden.</p>
-    <div class="principles-grid">
-      <div class="principle">
-        <h3>Verständlich statt kompliziert</h3>
-        <p>Keine Fachbegriffe, keine Zahlenfriedhöfe. Sie erfahren, was die Werbung gebracht hat, in einfachen Worten.</p>
-      </div>
-      <div class="principle">
-        <h3>Ihr Werbegeld bleibt sichtbar</h3>
-        <p>Das Werbebudget bezahlen Sie direkt an die Plattform. Unser Honorar ist davon klar getrennt.</p>
-      </div>
-      <div class="principle">
-        <h3>Alles gehört Ihnen</h3>
-        <p>Ihr Werbekonto, Ihre Videos, Ihre Daten. Auch wenn wir einmal nicht mehr zusammenarbeiten.</p>
-      </div>
-      <div class="principle">
-        <h3>Ehrliche Einschätzung</h3>
-        <p>Wenn Werbung für Ihr Geschäft nicht passt, sagen wir es Ihnen, bevor Sie Geld ausgeben.</p>
-      </div>
-    </div>
+    <p class="cases-note">Fiktive Beispiele zur Veranschaulichung, keine echten Kundendaten.</p>
   </section>
 
   <!-- FAQ -->
   <section id="faq">
-    <div class="faq-wrap">
-      <div>
-        <span class="label">Fragen</span>
-        <h2>Häufige Fragen.</h2>
-        <p class="section-intro">Was Unternehmerinnen und Unternehmer uns vor dem Start am häufigsten fragen. Ihre Frage ist nicht dabei? <a href="#contact" style="color: var(--accent);">Schreiben Sie uns.</a></p>
-      </div>
-      <div class="faq-list">
-        <details class="faq-item">
-          <summary>Ich kenne mich mit Social Media kaum aus. Ist das ein Problem?</summary>
-          <p>Überhaupt nicht, die meisten unserer Gespräche beginnen genau so. Sie müssen weder posten noch eine Software bedienen. Wir erklären Ihnen alles, was Sie wissen müssen, in einfachen Worten.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Brauche ich ein Instagram- oder Facebook-Profil?</summary>
-          <p>Eine Facebook-Seite braucht es, damit Werbung geschaltet werden kann. Falls Sie noch keine haben, richten wir sie gemeinsam mit Ihnen ein. Ein aktives Profil mit vielen Beiträgen ist nicht nötig.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Was kostet das?</summary>
-          <p>Es gibt zwei Teile: unser Honorar für Videos, Einrichtung und Betreuung, und das Werbebudget, das Sie direkt an Instagram und Facebook (Meta) bezahlen. Nach dem Erstgespräch erhalten Sie ein klares Angebot ohne versteckte Kosten.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Wie viel Werbebudget brauche ich?</summary>
-          <p>Das hängt von Ihrer Branche und Region ab. Im Erstgespräch geben wir Ihnen eine konkrete Empfehlung: genug, um aussagekräftige Ergebnisse zu sehen, ohne Geld zu verschwenden.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Wann kommen die ersten Anfragen?</summary>
-          <p>Oft schon in den ersten Wochen. Bis die Werbung richtig rund läuft, dauert es meist etwas länger, weil wir testen, welche Videos und Botschaften bei Ihren Kunden am besten ankommen.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Können Sie Ergebnisse garantieren?</summary>
-          <p>Nein, und seien Sie vorsichtig bei allen, die das tun. Wie gut Werbung wirkt, hängt auch von Ihrem Angebot, Ihren Preisen und Ihrer Region ab. Was wir versprechen: ehrliche Einschätzung vorab, saubere Arbeit und volle Transparenz darüber, was Ihr Geld bewirkt.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Brauche ich eine eigene Website?</summary>
-          <p>Nicht zwingend. Anfragen können auch direkt über Instagram und Facebook, per Telefon oder über Ihr bestehendes Buchungstool kommen. Wir finden mit Ihnen den einfachsten Weg.</p>
-        </details>
-      </div>
+    <h2>Häufige Fragen.</h2>
+    <p class="section-intro">Ihre Frage ist nicht dabei? <a href="#contact" style="color: var(--accent);">Schreiben Sie uns.</a></p>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Ich kenne mich mit Social Media nicht aus. Ist das ein Problem?</summary>
+        <p>Nein, die meisten unserer Gespräche beginnen genau so. Sie müssen weder posten noch eine Software bedienen. Alles, was Sie wissen müssen, erklären wir Ihnen in einfachen Worten.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Was kostet das?</summary>
+        <p>Es gibt zwei Teile: unser Honorar und das Werbebudget, das Sie direkt an Instagram und Facebook bezahlen. Nach dem Erstgespräch erhalten Sie ein klares Angebot ohne versteckte Kosten, inklusive Empfehlung für das Werbebudget.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Wann kommen die ersten Anfragen?</summary>
+        <p>Oft schon in den ersten Wochen. Bis die Werbung richtig rund läuft, dauert es meist etwas länger, weil wir testen, was bei Ihren Kunden am besten ankommt.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Können Sie Ergebnisse garantieren?</summary>
+        <p>Nein, und seien Sie vorsichtig bei allen, die das tun. Was wir versprechen: eine ehrliche Einschätzung vorab, saubere Arbeit und volle Transparenz darüber, was Ihr Geld bewirkt.</p>
+      </details>
     </div>
-  </section>
-
-  <!-- CTA BAND -->
-  <section class="cta-band">
-    <h2>Finden wir heraus, was für Sie möglich ist.</h2>
-    <p>Im kostenlosen Erstgespräch schauen wir uns Ihr Geschäft an und sagen Ihnen ehrlich, ob und wie Werbung bei Ihnen funktioniert.</p>
-    <a href="#contact" class="btn-primary">Erstgespräch vereinbaren →</a>
   </section>
 
   <!-- CONTACT -->
   <section id="contact">
     <div class="contact-wrapper">
       <div class="contact-info">
-        <span class="label">Kontakt</span>
         <h2>Kostenloses<br>Erstgespräch.</h2>
-        <p>Erzählen Sie uns kurz von Ihrem Geschäft. Wir melden uns innerhalb von 24 Stunden und vereinbaren einen Termin.</p>
-        <ul class="check-list">
-          <li>Rund 20 Minuten, per Telefon oder Video</li>
-          <li>Ehrliche Einschätzung Ihrer Möglichkeiten</li>
-          <li>Konkrete Ideen für Ihr Geschäft</li>
-          <li>Kostenlos und unverbindlich</li>
-        </ul>
+        <p>Erzählen Sie uns kurz von Ihrem Geschäft. Wir melden uns innerhalb von 24 Stunden.</p>
       </div>
       <form action="https://formspree.io/f/mgojapye" method="POST" onsubmit="handleSubmit(event)">
         <input type="hidden" name="_subject" value="Neue Anfrage über Hookwerk">
@@ -1239,24 +662,13 @@
           <input type="email" name="email" placeholder="E-Mail-Adresse" required>
           <input type="tel" name="telefon" placeholder="Telefon (optional)">
         </div>
-        <select name="branche">
-          <option value="" disabled selected>Ihre Branche</option>
-          <option>Coiffeur &amp; Beauty</option>
-          <option>Fitness &amp; Sport</option>
-          <option>Handwerk</option>
-          <option>Gastronomie</option>
-          <option>Praxis &amp; Therapie</option>
-          <option>Laden / Onlineshop</option>
-          <option>Andere</option>
-        </select>
-        <textarea name="nachricht" placeholder="Was wünschen Sie sich? Zum Beispiel: mehr Buchungen unter der Woche, neue Kunden aus der Region …"></textarea>
-        <button type="submit" class="form-submit">Erstgespräch anfragen →</button>
+        <textarea name="nachricht" placeholder="Was wünschen Sie sich? Zum Beispiel: mehr Buchungen unter der Woche"></textarea>
+        <button type="submit" class="form-submit">Erstgespräch anfragen</button>
         <p class="form-hint">Mit dem Absenden akzeptieren Sie unsere <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
       </form>
     </div>
   </section>
 
-  <!-- FOOTER -->
   <footer>
     <a href="#hero" class="logo" aria-label="Hookwerk Startseite">
       <svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#c6f432" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="5" r="2.75"/><path d="M20 8v10a7.5 7.5 0 0 1-15 0v-3l4.5 3.5"/></g></svg>
@@ -1264,8 +676,6 @@
     </a>
     <span>© 2026 Hookwerk · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
   </footer>
-
-  <a href="#contact" class="btn-primary mobile-cta">Kostenloses Erstgespräch</a>
 
   <script>
     async function handleSubmit(e) {
@@ -1286,34 +696,6 @@
         btn.disabled = false;
       }
     }
-
-    // Hide the mobile CTA while the hero buttons or the contact form are on screen
-    const mobileCta = document.querySelector('.mobile-cta');
-    const visible = new Set();
-    const ctaObserver = new IntersectionObserver((entries) => {
-      entries.forEach(en => en.isIntersecting ? visible.add(en.target) : visible.delete(en.target));
-      mobileCta.classList.toggle('hidden', visible.size > 0);
-    });
-    ctaObserver.observe(document.querySelector('.hero-actions'));
-    ctaObserver.observe(document.querySelector('#contact'));
-
-    // Subtle scroll fade-in
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(el => {
-        if (el.isIntersecting) {
-          el.target.style.opacity = '1';
-          el.target.style.transform = '';
-          observer.unobserve(el.target);
-        }
-      });
-    }, { threshold: 0.1 });
-
-    document.querySelectorAll('.problem-card, .how-step, .split-card, .industry, .case-card, .process-step, .principle, .faq-item').forEach(el => {
-      el.style.opacity = '0';
-      el.style.transform = 'translateY(20px)';
-      el.style.transition = 'opacity 0.5s ease, transform 0.5s ease, border-color 0.2s';
-      observer.observe(el);
-    });
   </script>
 </body>
 </html>
